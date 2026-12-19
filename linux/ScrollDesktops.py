@@ -89,10 +89,12 @@ Item {
             var S = Workspace.screens;
             var SIZE = %(size)d;
             var inside = false;
+            var sg = null;
             for (var i = 0; i < S.length; i++) {
                 var g = S[i].geometry;
                 if (p.x < g.x || p.x >= g.x + g.width || p.y < g.y || p.y >= g.y + g.height)
                     continue;
+                sg = g;
                 var nx = (p.x - g.x < SIZE) || (g.x + g.width - 1 - p.x < SIZE);
                 var ny = (p.y - g.y < SIZE) || (g.y + g.height - 1 - p.y < SIZE);
                 inside = nx && ny;
@@ -102,15 +104,28 @@ Item {
                 try {
                     var W = (typeof Workspace.windowList === "function")
                             ? Workspace.windowList() : Workspace.windows;
+                    var onPanel = false;
+                    var covered = false;
                     for (var j = 0; j < W.length; j++) {
                         var w = W[j];
-                        if (!w || !w.dock) continue;
+                        if (!w || w.desktopWindow || w.minimized) continue;
                         var f = w.frameGeometry;
-                        if (p.x >= f.x && p.x < f.x + f.width && p.y >= f.y && p.y < f.y + f.height) {
-                            inside = true;
-                            break;
+                        if (p.x < f.x || p.x >= f.x + f.width || p.y < f.y || p.y >= f.y + f.height)
+                            continue;
+                        if (w.dock) {
+                            onPanel = true;
+                            continue;
                         }
+                        // a fullscreen (or screen-sized) window on this desktop hides the panel
+                        var big = w.fullScreen
+                                  || (sg && f.width >= sg.width && f.height >= sg.height);
+                        if (!big) continue;
+                        var here = w.onAllDesktops || !w.desktops || w.desktops.length === 0;
+                        for (var k = 0; !here && k < w.desktops.length; k++)
+                            if (w.desktops[k] === Workspace.currentDesktop) here = true;
+                        if (here) covered = true;
                     }
+                    if (onPanel && !covered) inside = true;
                 } catch (err) {
                     if (!panelErr) {
                         panelErr = true;
