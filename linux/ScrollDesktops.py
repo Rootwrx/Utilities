@@ -54,12 +54,16 @@ BUS_NAME = "org.scrolldesktops.Helper"
 KWIN_SCRIPT_NAME = "scrolldesktops-corner"
 
 QML = """
+
 import QtQuick
 import org.kde.kwin
 
 Item {
     property bool last: false
     property bool panelErr: false
+    property var docks: []
+    property real lastX: -1
+    property real lastY: -1
 
     DBusCall {
         id: cornerCall
@@ -76,16 +80,71 @@ Item {
         method: "Hello"
     }
 
+    function refreshDocks() {
+        try {
+            var W = (typeof Workspace.windowList === "function")
+                    ? Workspace.windowList() : Workspace.windows;
+            var d = [];
+            for (var i = 0; i < W.length; i++)
+                if (W[i] && W[i].dock) d.push(W[i]);
+            if (d.length !== docks.length)
+                console.log("scrolldesktops docks: " + d.length);
+            docks = d;
+        } catch (err) { console.log("scrolldesktops dock refresh failed: " + err); }
+    }
+
+    Connections {
+        target: Workspace
+        function onWindowAdded(w) { dockRefresh.restart(); }
+        function onWindowRemoved(w) { dockRefresh.restart(); }
+    }
+
+    // debounced, runs after the window properties have settled
+    Timer {
+        id: dockRefresh
+        interval: 300; repeat: false
+        onTriggered: refreshDocks()
+    }
+
+    // safety net: rescan every 3 s
+    Timer {
+        interval: 3000; repeat: true; running: true
+        onTriggered: refreshDocks()
+    }
+
     Component.onCompleted: {
         console.log("scrolldesktops helper started");
+        refreshDocks();
         helloCall.arguments = [];
         helloCall.call();
     }
 
+    function coveredByBigWindow(p, sg) {
+        var W = (typeof Workspace.windowList === "function")
+                ? Workspace.windowList() : Workspace.windows;
+        for (var j = 0; j < W.length; j++) {
+            var w = W[j];
+            if (!w || w.dock || w.desktopWindow || w.minimized) continue;
+            var f = w.frameGeometry;
+            if (p.x < f.x || p.x >= f.x + f.width || p.y < f.y || p.y >= f.y + f.height)
+                continue;
+            var big = w.fullScreen || (sg && f.width >= sg.width && f.height >= sg.height);
+            if (!big) continue;
+            var here = w.onAllDesktops || !w.desktops || w.desktops.length === 0;
+            for (var k = 0; !here && k < w.desktops.length; k++)
+                if (w.desktops[k] === Workspace.currentDesktop) here = true;
+            if (here) return true;
+        }
+        return false;
+    }
+
     Timer {
-        interval: 40; repeat: true; running: true
+        interval: 60; repeat: true; running: true
         onTriggered: {
             var p = Workspace.cursorPos;
+            if (p.x === lastX && p.y === lastY) return;   // cursor did not move
+            lastX = p.x; lastY = p.y;
+
             var S = Workspace.screens;
             var SIZE = %(size)d;
             var inside = false;
@@ -101,37 +160,15 @@ Item {
                 break;
             }
             if (!inside && %(panel)s) {
-                try {
-                    var W = (typeof Workspace.windowList === "function")
-                            ? Workspace.windowList() : Workspace.windows;
-                    var onPanel = false;
-                    var covered = false;
-                    for (var j = 0; j < W.length; j++) {
-                        var w = W[j];
-                        if (!w || w.desktopWindow || w.minimized) continue;
-                        var f = w.frameGeometry;
-                        if (p.x < f.x || p.x >= f.x + f.width || p.y < f.y || p.y >= f.y + f.height)
-                            continue;
-                        if (w.dock) {
-                            onPanel = true;
-                            continue;
-                        }
-                        // a fullscreen (or screen-sized) window on this desktop hides the panel
-                        var big = w.fullScreen
-                                  || (sg && f.width >= sg.width && f.height >= sg.height);
-                        if (!big) continue;
-                        var here = w.onAllDesktops || !w.desktops || w.desktops.length === 0;
-                        for (var k = 0; !here && k < w.desktops.length; k++)
-                            if (w.desktops[k] === Workspace.currentDesktop) here = true;
-                        if (here) covered = true;
-                    }
-                    if (onPanel && !covered) inside = true;
-                } catch (err) {
-                    if (!panelErr) {
-                        panelErr = true;
-                        console.log("scrolldesktops panel check failed: " + err);
+                var onPanel = false;
+                for (var d = 0; d < docks.length; d++) {
+                    var f = docks[d].frameGeometry;
+                    if (p.x >= f.x && p.x < f.x + f.width && p.y >= f.y && p.y < f.y + f.height) {
+                        onPanel = true; break;
                     }
                 }
+                // the expensive full window scan only happens while over a panel
+                if (onPanel && !coveredByBigWindow(p, sg)) inside = true;
             }
             if (inside !== last) {
                 last = inside;
@@ -141,6 +178,7 @@ Item {
         }
     }
 }
+
 """
 
 
