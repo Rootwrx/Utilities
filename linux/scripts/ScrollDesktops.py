@@ -177,9 +177,13 @@ Item {
             if (p.x < g.x || p.x >= g.x + g.width || p.y < g.y || p.y >= g.y + g.height)
                 continue;
             sg = g;
-            var nx = (p.x - g.x < SIZE) || (g.x + g.width - 1 - p.x < SIZE);
-            var ny = (p.y - g.y < SIZE) || (g.y + g.height - 1 - p.y < SIZE);
-            inside = nx && ny;
+            var nearLeft = p.x - g.x < SIZE;
+            var nearRight = g.x + g.width - 1 - p.x < SIZE;
+            var nearTop = p.y - g.y < SIZE;
+            var nearBottom = g.y + g.height - 1 - p.y < SIZE;
+
+            // Entire top edge, plus the two bottom corners.
+            inside = nearTop || (nearBottom && (nearLeft || nearRight));
             break;
         }
         if (!inside && %(panel)s) {
