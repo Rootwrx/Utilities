@@ -19,10 +19,12 @@ CoordMode "Mouse", "Screen"
 ; Works when:
 ;   1) the mouse is over the desktop or taskbar
 ;   2) the mouse is in one of the 4 screen corners (even over a window)
-;   3) Alt is held, anywhere (Alt + wheel), including fullscreen apps
+;   3) the mouse is at the top edge of the screen (even over a window)
+;   4) Alt is held, anywhere (Alt + wheel), including fullscreen apps
 
 CoolDownMs := 250  ; minimum delay between two switches
-CornerSize := 40   ; size (px) of the square corner zones on each monitor
+CornerSize := 100  ; size (px) of the square corner zones on each monitor
+TopEdgeSize := 5   ; height (px) of the top-edge zone on each monitor
 
 #HotIf ShouldScroll()
 *WheelUp::SwitchDesktop("Left")
@@ -30,7 +32,7 @@ CornerSize := 40   ; size (px) of the square corner zones on each monitor
 #HotIf
 
 ShouldScroll() {
-    return GetKeyState("Alt", "P") || MouseInCorner() || MouseOverDesktopOrTaskbar()
+    return GetKeyState("Alt", "P") || MouseInCorner() || MouseAtTopEdge() || MouseOverDesktopOrTaskbar()
 }
 
 MouseInCorner() {
@@ -44,6 +46,19 @@ MouseInCorner() {
         nearX := (mx - l < CornerSize) || (r - 1 - mx < CornerSize)
         nearY := (my - t < CornerSize) || (b - 1 - my < CornerSize)
         return nearX && nearY
+    }
+    return false
+}
+
+MouseAtTopEdge() {
+    global TopEdgeSize
+    MouseGetPos(&mx, &my)
+    Loop MonitorGetCount() {
+        MonitorGet(A_Index, &l, &t, &r, &b)
+        if (mx < l || mx >= r || my < t || my >= b)
+            continue
+        ; mouse is on this monitor: is it within TopEdgeSize of its top edge?
+        return my - t < TopEdgeSize
     }
     return false
 }
