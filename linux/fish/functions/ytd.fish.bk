@@ -1,0 +1,56 @@
+function ytd --description "Simple yt-dlp wrapper with friendly options"
+    argparse h/help a/audio m/mute S/subs-only 's/subs=' 'e/ext=' 'q/quality=' 'o/out=' -- $argv
+    or return
+
+    if set -q _flag_help; or test (count $argv) -eq 0
+        echo "Usage: ytd URL [options]"
+        echo
+        echo "  (default)          video + sound"
+        echo "  -a, --audio        audio only"
+        echo "  -m, --mute         video without sound"
+        echo "  -s, --subs LANGS   also get subtitles, e.g. en  or  en,fr"
+        echo "  -S, --subs-only    only subtitles (English unless --subs is given)"
+        echo "  -e, --ext EXT      video: mp4 mkv webm | audio: mp3 m4a opus wav"
+        echo "  -q, --quality N    video: max height (720) | audio: bitrate in kbps (192)"
+        echo "  -o, --out DIR      destination folder (default: downloads)"
+        return
+    end
+
+    set -l url $argv[1]
+    set -l out .
+    set -q _flag_out; and set out $_flag_out
+
+    set -l args --no-playlist -o "$out/%(title)s.%(ext)s"
+
+    # Subtitles (can be combined with any mode)
+    if set -q _flag_subs; or set -q _flag_subs_only
+        set -l langs en
+        set -q _flag_subs; and set langs $_flag_subs
+        set -a args --write-subs --write-auto-subs --sub-langs $langs
+    end
+
+    if set -q _flag_subs_only
+        # Subtitles only
+        set -a args --skip-download
+
+    else if set -q _flag_audio
+        # Audio only
+        set -l fmt mp3
+        set -l kbps 192
+        set -q _flag_ext; and set fmt $_flag_ext
+        set -q _flag_quality; and set kbps $_flag_quality
+        set -a args -x --audio-format $fmt --audio-quality {$kbps}K
+
+    else
+        # Video (with or without sound)
+        set -l h ""
+        set -q _flag_quality; and set h "[height<=$_flag_quality]"
+        set -l sel "bv*$h+ba/b$h"
+        set -q _flag_mute; and set sel "bv*$h"
+        set -l ext mp4
+        set -q _flag_ext; and set ext $_flag_ext
+        set -a args -f $sel --merge-output-format $ext
+    end
+
+    yt-dlp $args $url
+end
