@@ -25,6 +25,7 @@ Setup (Arch):
   # log out and back in (group change), then:
   python3 scroll_desktops.py
 """
+
 import glob
 import shutil
 import os
@@ -47,6 +48,7 @@ MODIFIER_KEYS = (e.KEY_LEFTALT, e.KEY_RIGHTALT)   # e.g. (e.KEY_LEFTMETA, e.KEY_
 PANEL_SCROLL = True # wheel over a panel (taskbar) switches desktops, like the AHK taskbar zone
 VERBOSE = False     # True = print corner enter/leave and switches (for debugging)
 INVERT = False      # True = wheel up -> next desktop
+RESCAN_SECONDS = 2  # how often to look for newly plugged-in devices
 # ------------------------------------------
 
 VIRTUAL_PREFIX = "scrolldesktops-"
@@ -54,7 +56,6 @@ BUS_NAME = "org.scrolldesktops.Helper"
 KWIN_SCRIPT_NAME = "scrolldesktops-corner"
 
 QML = """
-
 import QtQuick
 import org.kde.kwin
 
@@ -72,6 +73,7 @@ Item {
         dbusInterface: "org.scrolldesktops.Helper"
         method: "Corner"
     }
+
     DBusCall {
         id: helloCall
         service: "org.scrolldesktops.Helper"
@@ -144,7 +146,6 @@ Item {
             var p = Workspace.cursorPos;
             if (p.x === lastX && p.y === lastY) return;   // cursor did not move
             lastX = p.x; lastY = p.y;
-
             var S = Workspace.screens;
             var SIZE = %(size)d;
             var inside = false;
@@ -178,7 +179,6 @@ Item {
         }
     }
 }
-
 """
 
 
@@ -236,6 +236,7 @@ def load_kwin_helper(bus):
     path = KWIN_QML_PATH = os.path.join(rundir, "corner.qml")
     with open(path, "w") as f:
         f.write(QML % {"size": CORNER_SIZE, "panel": "true" if PANEL_SCROLL else "false"})
+
     scripting = dbus.Interface(bus.get_object("org.kde.KWin", "/Scripting"),
                                "org.kde.kwin.Scripting")
     for n in (KWIN_SCRIPT_NAME, path):   # remove any stale copy from a previous run
@@ -243,6 +244,7 @@ def load_kwin_helper(bus):
             scripting.unloadScript(n)
         except dbus.DBusException:
             pass
+
     sid = None
     for method in ("loadDeclarativeScript", "loadScript"):
         for args in ((path, KWIN_SCRIPT_NAME), (path,)):
@@ -275,17 +277,54 @@ def main():
     helper = Helper(bus)  # keep a reference
     scripting = load_kwin_helper(bus)
 
-    outputs = []
+    outputs = []          # (dev, ui) of devices currently handled
+    known = set()         # event paths already examined (handled or deliberately ignored)
+    seen = []
+    errors = []
+    denied = 0
+
+    IO_WATCH_FLAGS = GLib.IO_IN | GLib.IO_HUP | GLib.IO_ERR | GLib.IO_NVAL
+    IO_BAD = GLib.IO_HUP | GLib.IO_ERR | GLib.IO_NVAL
 
     def should_scroll():
         return bool(State.mods_down) or State.corner
 
+    def drop_device(dev, ui):
+        """Release a device that disappeared / errored."""
+        State.mods_down.clear()          # avoid a stuck Alt state
+        try:
+            dev.ungrab()
+        except Exception:
+            pass
+        if ui is not None:
+            try:
+                ui.close()
+            except Exception:
+                pass
+        try:
+            dev.close()
+        except Exception:
+            pass
+        try:
+            outputs.remove((dev, ui))
+        except ValueError:
+            pass
+        print("device removed:", dev.name)
+
     def make_handler(dev, ui, has_lowres=True):
         def on_readable(fd, cond):
+            # device vanished: stop watching it, otherwise poll() spins at 100% CPU
+            if cond & IO_BAD:
+                drop_device(dev, ui)
+                return False
             try:
                 events = list(dev.read())
+            except BlockingIOError:
+                return True              # nothing to read right now, keep watching
             except OSError:
-                return False  # device unplugged
+                drop_device(dev, ui)     # real error (ENODEV)
+                return False
+
             for ev in events:
                 if ev.type == e.EV_KEY and ev.code in MODIFIER_KEYS:
                     if ev.value:
@@ -300,41 +339,62 @@ def main():
                             up = ev.value > 0          # wheel up = previous desktop
                             switch_desktop(bus, going_right=(not up) != INVERT)
                         continue                       # swallow the wheel event
-                    ui.write_event(ev)
+                    try:
+                        ui.write_event(ev)
+                    except OSError:
+                        pass
             return True
         return on_readable
 
-    denied = 0
-    seen = []
-    errors = []
-    found = sorted(glob.glob('/dev/input/event*'))
-    for path in found:
+    def add_device(path, initial):
+        nonlocal denied
         try:
             dev = InputDevice(path)
         except PermissionError:
-            denied += 1
-            continue
+            if initial:
+                denied += 1
+            return        # not marked as known: retry on next rescan
         except OSError as ex:
-            errors.append("  %s: %s" % (path, ex))
-            continue
+            if initial:
+                errors.append("  %s: %s" % (path, ex))
+            return        # not marked as known: retry on next rescan
+
+        known.add(path)
+
         if dev.name.startswith(VIRTUAL_PREFIX):
-            continue
+            dev.close()
+            return
+
         caps = dev.capabilities()
         keys = caps.get(e.EV_KEY, [])
         rels = caps.get(e.EV_REL, [])
         has_lowres = e.REL_WHEEL in rels
         is_mouse = has_lowres or e.REL_WHEEL_HI_RES in rels
-        seen.append((path, dev.name, is_mouse, any(k in keys for k in MODIFIER_KEYS)))
         is_kbd = any(k in keys for k in MODIFIER_KEYS)
+        seen.append((path, dev.name, is_mouse, is_kbd))
         if not (is_mouse or is_kbd):
-            continue
+            dev.close()
+            return
+
         ui = None
         if is_mouse:
-            ui = UInput.from_device(dev, name=VIRTUAL_PREFIX + dev.name)
-            dev.grab()                 # we re-emit everything through `ui`
-            outputs.append((dev, ui))
-        GLib.io_add_watch(dev.fd, GLib.IO_IN, make_handler(dev, ui, has_lowres))
+            try:
+                ui = UInput.from_device(dev, name=VIRTUAL_PREFIX + dev.name)
+                dev.grab()             # we re-emit everything through `ui`
+            except OSError as ex:
+                print("cannot grab %s: %s" % (dev.name, ex), file=sys.stderr)
+                if ui is not None:
+                    ui.close()
+                dev.close()
+                return
+        outputs.append((dev, ui))
+        GLib.io_add_watch(dev.fd, IO_WATCH_FLAGS, make_handler(dev, ui, has_lowres))
         print(("mouse   " if is_mouse else "keyboard"), dev.name)
+
+    # ---- initial scan ----
+    found = sorted(glob.glob('/dev/input/event*'))
+    for path in found:
+        add_device(path, initial=True)
 
     if not outputs:
         if denied:
@@ -348,6 +408,16 @@ def main():
         sys.exit("No mouse with a scroll wheel found. Devices seen:\n" + "\n".join(lines)
                  + "\nIf your mouse is missing, check: ls -l /dev/input/ and id -nG")
 
+    # ---- hot-plug: periodically look for new event nodes ----
+    def rescan():
+        current = set(glob.glob('/dev/input/event*'))
+        known.intersection_update(current)     # forget nodes that no longer exist
+        for path in sorted(current - known):
+            add_device(path, initial=False)
+        return True
+
+    GLib.timeout_add_seconds(RESCAN_SECONDS, rescan)
+
     def check_helper():
         if not State.helper_ok:
             print("WARNING: KWin corner helper did not connect - corners won't work.\n"
@@ -355,17 +425,22 @@ def main():
                   "or:  journalctl -b -g 'scrolldesktops|qml' --since '2 min ago'",
                   file=sys.stderr)
         return False
+
     GLib.timeout_add_seconds(3, check_helper)
 
     loop = GLib.MainLoop()
 
     def cleanup(*_):
-        for dev, ui in outputs:
+        for dev, ui in list(outputs):
             try:
                 dev.ungrab()
-            except OSError:
+            except Exception:
                 pass
-            ui.close()
+            if ui is not None:
+                try:
+                    ui.close()
+                except Exception:
+                    pass
         try:
             scripting.unloadScript(KWIN_SCRIPT_NAME)
         except Exception:
@@ -378,6 +453,7 @@ def main():
 
     signal.signal(signal.SIGINT, cleanup)
     signal.signal(signal.SIGTERM, cleanup)
+
     print("running - Alt+wheel or wheel in a corner switches desktops (Ctrl+C to quit)")
     loop.run()
 
