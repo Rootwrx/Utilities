@@ -48,7 +48,7 @@ DialogWidth=810
 arrangement=1
 changedPositions={"desktop:/Chrome Passwords.csv":["1920x1080","0","0"]}
 lastResolution=1920x1080
-positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0","desktop:/kde-themes.zip","0","2"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
+positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/kde-themes","0","1","desktop:/kde-themes.zip","0","2","desktop:/Chrome Passwords.csv","0","0"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
 sortMode=-1
 textLines=1
 
@@ -89,12 +89,14 @@ plugin=com.github.kenansalar.plasma-gnome-pager
 
 [Containments][74][Applets][118][Configuration][Appearance]
 dotSize=18
+occupancyStyle=0
 
 [Containments][74][Applets][118][Configuration][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
 
 [Containments][74][Applets][118][Configuration][General]
+dynamicWorkspaces=true
 enableScroll=false
 pillClickAction=2
 
@@ -194,6 +196,9 @@ plugin=org.kde.plasma.dwellclicker
 immutability=1
 plugin=org.kde.plasma.battery
 
+[Containments][74][Applets][79][Applets][91][Configuration][General]
+showPercentage=true
+
 [Containments][74][Applets][79][Applets][92]
 immutability=1
 plugin=org.kde.plasma.brightness
@@ -229,12 +234,15 @@ plugin=com.github.kenansalar.plasma-gnome-pager
 
 [Containments][74][Applets][95][Configuration][Appearance]
 dotSize=18
+occupancyStyle=0
+occupiedOpacity=0.67
 
 [Containments][74][Applets][95][Configuration][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
 
 [Containments][74][Applets][95][Configuration][General]
+dynamicWorkspaces=true
 enableScroll=false
 pillClickAction=2
 
@@ -251,4 +259,4 @@ AppletOrder=100;75;95;97;76;77;96;118;78;94;79;90
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/kde-themes.zip,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
+screenMapping=desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes.zip,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
