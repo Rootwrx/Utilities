@@ -143,6 +143,10 @@ popupHeight=432
 popupWidth=432
 wallpaperplugin=org.kde.image
 
+[Containments][74][Applets][79][Applets][119]
+immutability=1
+plugin=org.kde.plasma.mediacontroller
+
 [Containments][74][Applets][79][Applets][80]
 immutability=1
 plugin=org.kde.plasma.notifications

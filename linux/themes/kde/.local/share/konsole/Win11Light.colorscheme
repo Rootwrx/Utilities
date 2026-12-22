@@ -11,7 +11,7 @@ Color=26,26,26
 Color=0,0,0
 
 [Color0]
-Color=26,26,26
+Color=255,255,255
 
 [Color0Intense]
 Color=96,96,96
@@ -23,10 +23,10 @@ Color=197,15,31
 Color=231,72,86
 
 [Color2]
-Color=19,124,14
+Color=0,120,212
 
 [Color2Intense]
-Color=16,137,62
+Color=0,120,212
 
 [Color3]
 Color=157,93,0
@@ -47,10 +47,10 @@ Color=136,23,152
 Color=180,0,158
 
 [Color6]
-Color=0,115,134
+Color=0,120,212
 
 [Color6Intense]
-Color=3,131,135
+Color=0,120,212
 
 [Color7]
 Color=118,118,118
