@@ -1,10 +1,6 @@
 [General]
 Number of Actions=0
 
-[PlasmaTransientsConfig]
-popupHeight=451
-popupWidth=560
-
 [PlasmaViews][Panel 74]
 floating=0
 floatingApplets=1
@@ -12,15 +8,6 @@ panelOpacity=1
 shell=org.kde.plasma.desktop
 
 [PlasmaViews][Panel 74][Defaults]
-thickness=48
-
-[PlasmaViews][Panel 98]
-floating=0
-floatingApplets=1
-panelOpacity=1
-shell=org.kde.plasma.desktop
-
-[PlasmaViews][Panel 98][Defaults]
 thickness=48
 
 [Updates]
