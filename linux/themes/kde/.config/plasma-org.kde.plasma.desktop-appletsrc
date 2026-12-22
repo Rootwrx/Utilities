@@ -48,7 +48,7 @@ DialogWidth=810
 arrangement=1
 changedPositions={"desktop:/Chrome Passwords.csv":["1920x1080","0","0"]}
 lastResolution=1920x1080
-positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/Chrome Passwords.csv","0","0","desktop:/kde-themes","0","1"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
+positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/Chrome Passwords.csv","0","0"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
 sortMode=-1
 textLines=1
 
@@ -64,6 +64,40 @@ location=4
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
 
+[Containments][74][Applets][100]
+immutability=1
+plugin=org.kde.plasma.kickoff
+
+[Containments][74][Applets][100][Configuration]
+popupHeight=753
+popupWidth=791
+
+[Containments][74][Applets][100][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][74][Applets][100][Configuration][General]
+alphaSort=true
+applicationsDisplay=0
+compactMode=true
+favoritesPortedToKAstats=true
+systemFavorites=suspend\\,hibernate\\,reboot\\,shutdown
+
+[Containments][74][Applets][118]
+immutability=1
+plugin=com.github.kenansalar.plasma-gnome-pager
+
+[Containments][74][Applets][118][Configuration][Appearance]
+dotSize=18
+
+[Containments][74][Applets][118][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][74][Applets][118][Configuration][General]
+enableScroll=false
+pillClickAction=2
+
 [Containments][74][Applets][75]
 immutability=1
 plugin=org.kde.plasma.panelspacer
@@ -73,8 +107,8 @@ immutability=1
 plugin=org.kde.plasma.kickoff
 
 [Containments][74][Applets][76][Configuration]
-popupHeight=567
-popupWidth=795
+popupHeight=753
+popupWidth=791
 
 [Containments][74][Applets][76][Configuration][ConfigDialog]
 DialogHeight=630
@@ -172,9 +206,45 @@ plugin=org.kde.plasma.digitalclock
 popupHeight=400
 popupWidth=560
 
+[Containments][74][Applets][94]
+immutability=1
+plugin=ChatAI-Plasmoid
+
+[Containments][74][Applets][94][Configuration]
+popupHeight=832
+popupWidth=716
+
+[Containments][74][Applets][94][Configuration][General]
+favIcon=https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png
+lastFavIcon=https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png
+url=https://chatgpt.com
+
+[Containments][74][Applets][95]
+immutability=1
+plugin=com.github.kenansalar.plasma-gnome-pager
+
+[Containments][74][Applets][95][Configuration][Appearance]
+dotSize=18
+
+[Containments][74][Applets][95][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][74][Applets][95][Configuration][General]
+enableScroll=false
+pillClickAction=2
+
+[Containments][74][Applets][96]
+immutability=1
+plugin=org.kde.plasma.panelspacer
+
+[Containments][74][Applets][97]
+immutability=1
+plugin=org.kde.plasma.panelspacer
+
 [Containments][74][General]
-AppletOrder=75;76;77;78;79;90
+AppletOrder=100;75;95;97;76;77;96;118;78;94;79;90
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
+screenMapping=desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
