@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Kenan Salar
+  SPDX-License-Identifier: GPL-3.0-or-later
+
+  The settings schema, each entry's comment its one documented meaning; Logic.DEFAULTS mirrors the
+  defaults. A default the theme or the display scale decides is 0 = auto, resolved in the widget, as a
+  KConfigXT default can only be a fixed literal.
+-->
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+
+    <group name="General">
+        <!-- Scroll over the strip to switch desktops. -->
+        <entry name="enableScroll" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- When scrolling past the first/last desktop, wrap around (else clamp). -->
+        <entry name="scrollWrap" type="Bool">
+            <default>false</default>
+        </entry>
+        <!-- Invert the scroll direction (wheel up → next desktop instead of previous). -->
+        <entry name="invertScroll" type="Bool">
+            <default>false</default>
+        </entry>
+        <!-- What clicking the current desktop does, an index into Logic.PILL_CLICK_ACTION and the combo:
+             0 = None, 1 = Show Desktop, 2 = Overview, 3 = Grid. Clicking another desktop still switches. -->
+        <entry name="pillClickAction" type="Int">
+            <default>0</default>
+        </entry>
+        <!-- Fire that action from anywhere on the widget (the hovered background), not just the current
+             desktop's pill. Clicking another dot still switches to it; inert while pillClickAction is None. -->
+        <entry name="pillClickAnywhere" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Show the desktop name in a tooltip on hover. -->
+        <entry name="showTooltips" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Also list the windows open on a desktop in its tooltip (needs showTooltips). -->
+        <entry name="showWindowList" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Offer Add/Remove desktop entries in the right-click menu. -->
+        <entry name="enableAddRemove" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Offer a "Rename Current Desktop…" entry in the right-click menu. -->
+        <entry name="enableRename" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- GNOME-style dynamic workspaces: auto-keep exactly one empty trailing desktop. -->
+        <entry name="dynamicWorkspaces" type="Bool">
+            <default>false</default>
+        </entry>
+        <!-- Base name for auto-created desktops ("<prefix> N"); empty = the localized default "Desktop". -->
+        <entry name="dynamicNamePrefix" type="String">
+            <default></default>
+        </entry>
+        <!-- Morph animation length in ms; 0 = follow the theme (Kirigami.Units.longDuration). -->
+        <entry name="animationDuration" type="Int">
+            <default>0</default>
+        </entry>
+    </group>
+
+    <group name="Appearance">
+        <!-- The overall look, an index into Logic.DOT_STYLE and the combo: 0 = Sliding pill,
+             1 = Filled & ring (no pill; the current desktop a filled dot, the others hollow rings). -->
+        <entry name="dotStyle" type="Int">
+            <default>0</default>
+        </entry>
+        <!-- Lay every desktop out in one line, ignoring the grid rows set in System Settings. -->
+        <entry name="singleLine" type="Bool">
+            <default>false</default>
+        </entry>
+        <!-- On a vertical panel, run the lines across it rather than down: a grid keeps KWin's orientation,
+             and with singleLine the one line is horizontal. No effect on a horizontal panel. -->
+        <entry name="matchDesktopGrid" type="Bool">
+            <default>false</default>
+        </entry>
+        <!-- Inactive-dot diameter in px; 0 = auto (Kirigami.Units.iconSizes.small / 2, HiDPI-aware). -->
+        <entry name="dotSize" type="Int">
+            <default>0</default>
+        </entry>
+        <!-- Active-pill thickness in px; 0 = auto (match the dot size). Sized independently of the dots. -->
+        <entry name="pillSize" type="Int">
+            <default>0</default>
+        </entry>
+        <!-- Uniform gap between elements, as a multiple of the dot size (GNOME-tight at 0.5). -->
+        <entry name="spacingFactor" type="Double">
+            <default>0.75</default>
+        </entry>
+        <!-- Active-capsule length, as a multiple of the pill thickness (its aspect ratio). -->
+        <entry name="pillWidthFactor" type="Double">
+            <default>4.5</default>
+        </entry>
+        <!-- Opacity of an inactive (dim) dot. -->
+        <entry name="inactiveOpacity" type="Double">
+            <default>0.45</default>
+        </entry>
+        <!-- Opacity an inactive dot brightens to on hover. -->
+        <entry name="hoverOpacity" type="Double">
+            <default>0.8</default>
+        </entry>
+        <!-- GNOME-style: draw a rounded background behind the whole pager while the pointer is over it. -->
+        <entry name="showHoverBackground" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Opacity of that hover background (only when showHoverBackground is on). -->
+        <entry name="hoverBackgroundOpacity" type="Double">
+            <default>0.12</default>
+        </entry>
+        <!-- Extra background length at each end of the strip, as a multiple of the pill thickness. -->
+        <entry name="hoverLengthFactor" type="Double">
+            <default>1.0</default>
+        </entry>
+        <!-- Extra background thickness on each side of the strip, likewise a multiple of the pill thickness,
+             capped at the panel's. 1.0 makes the background three pills thick, which matches GNOME. -->
+        <entry name="hoverThicknessFactor" type="Double">
+            <default>1.0</default>
+        </entry>
+        <!-- Brighten the dots of desktops that hold windows (occupied), so they stand out from empty ones. -->
+        <entry name="showOccupancy" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Opacity of the occupied marker (every occupancyStyle uses it; only when showOccupancy is on). -->
+        <entry name="occupiedOpacity" type="Double">
+            <default>0.7</default>
+        </entry>
+        <!-- How an occupied dot is marked, an index into Logic.OCCUPANCY and the combo: 0 = Filled (the
+             whole dot), 1 = Inner dot, 2 = Hollow ring, drawn as Filled in the Filled & ring style. Each
+             uses occupiedOpacity and the occupied colour. -->
+        <entry name="occupancyStyle" type="Int">
+            <default>2</default>
+        </entry>
+        <!-- Follow the color scheme; when false, use activeColor / inactiveColor / occupiedColor below. -->
+        <entry name="followThemeColors" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- Custom active-capsule colour (used only when followThemeColors is false). -->
+        <entry name="activeColor" type="Color">
+            <default>#3daee9</default>
+        </entry>
+        <!-- Custom inactive-dot colour (used only when followThemeColors is false). -->
+        <entry name="inactiveColor" type="Color">
+            <default>#eff0f1</default>
+        </entry>
+        <!-- Custom occupied-marker colour (used only when followThemeColors is false; else the theme accent). -->
+        <entry name="occupiedColor" type="Color">
+            <default>#3daee9</default>
+        </entry>
+        <!-- Custom hover-background colour (used only when followThemeColors is false; else the theme text colour). -->
+        <entry name="hoverBackgroundColor" type="Color">
+            <default>#eff0f1</default>
+        </entry>
+    </group>
+</kcfg>

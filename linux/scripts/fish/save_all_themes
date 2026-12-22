@@ -1,0 +1,70 @@
+#!/usr/bin/env fish
+# Usage: fish backup-kde-theme.fish           (back up)
+#        fish backup-kde-theme.fish restore   (apply)
+
+set root ~/Utilities/linux
+set dest $root/themes/kde
+
+set items \
+    .config/Kvantum \
+    .local/share/plasma/desktoptheme \
+    .local/share/plasma/look-and-feel \
+    .local/share/plasma/plasmoids \
+    .local/share/color-schemes \
+    .local/share/aurorae \
+    .local/share/icons \
+    .icons \
+    .local/share/wallpapers \
+    .local/share/konsole \
+    .config/gtk-3.0 \
+    .config/gtk-4.0 \
+    .config/kdeglobals \
+    .config/kwinrc \
+    .config/kwinrulesrc \
+    .config/plasmarc \
+    .config/plasmashellrc \
+    .config/plasma-org.kde.plasma.desktop-appletsrc \
+    .config/kcminputrc \
+    .config/kscreenlockerrc \
+    .config/ksplashrc \
+    .config/breezerc \
+    .config/konsolerc
+
+if test "$argv[1]" = restore
+    if not test -d $dest
+        echo "No backup found at $dest"
+        exit 1
+    end
+    cp -a $dest/. ~/
+    and echo "Applied. Log out and back in."
+    exit
+end
+
+for item in $items
+    set src ~/$item
+    if not test -e $src
+        echo "skip     $item"
+        continue
+    end
+    set target $dest/$item
+    mkdir -p (path dirname $target)
+    if test -d $src
+        mkdir -p $target
+        cp -a $src/. $target/
+    else
+        cp -a $src $target
+    end
+    and echo "saved    $item"
+end
+
+# Also include the extra themes already collected in Utilities
+for pair in color-schemes:.local/share/color-schemes themes/kvantum:.config/Kvantum
+    set p (string split : $pair)
+    if test -d $root/$p[1]
+        mkdir -p $dest/$p[2]
+        cp -a $root/$p[1]/. $dest/$p[2]/
+    end
+end
+
+echo "Done: $dest"
+du -sh $dest

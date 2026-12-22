@@ -1,0 +1,21 @@
+[Keyboard]
+RepeatDelay=200
+RepeatRate=50
+
+[Libinput][1739][0][Synaptics TM3139-001]
+NaturalScroll=true
+PointerAcceleration=0.600
+ScrollFactor=4
+
+[Libinput][2][1][PS/2 Generic Mouse]
+PointerAcceleration=1.000
+PointerAccelerationProfile=2
+ScrollFactor=4
+
+[Libinput][7247][52][SIGMACHIP Usb Mouse]
+PointerAcceleration=1.000
+ScrollFactor=2
+
+[Mouse]
+cursorSize=36
+cursorTheme=WhiteSur-cursors

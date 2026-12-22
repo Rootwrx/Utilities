@@ -1,0 +1,34 @@
+#!/usr/bin/env fish
+# Usage: fish backup-themes-only.fish           (back up)
+#        fish backup-themes-only.fish restore   (copy themes back)
+
+set dest ~/Desktop/kde-themes
+
+set dirs \
+    .local/share/plasma/desktoptheme \
+    .local/share/plasma/look-and-feel \
+    .local/share/aurorae \
+    .local/share/color-schemes \
+    .config/Kvantum
+
+if test "$argv[1]" = restore
+    if not test -d $dest
+        echo "No backup found at $dest"
+        exit 1
+    end
+    cp -a $dest/. ~/
+    and echo "Themes copied back. Select them in System Settings."
+    exit
+end
+
+for dir in $dirs
+    if not test -d ~/$dir
+        echo "skip     $dir"
+        continue
+    end
+    mkdir -p $dest/$dir
+    cp -a ~/$dir/. $dest/$dir/
+    and echo "saved    $dir"
+end
+
+echo "Done: $dest"

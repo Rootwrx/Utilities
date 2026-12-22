@@ -1,0 +1,11 @@
+[Desktop Entry]
+DefaultProfile=Archlinux.profile
+
+[General]
+ConfigVersion=1
+
+[SaveHistory Settings]
+Recent URLs[$e]=file:$HOME/Desktop
+
+[UiSettings]
+ColorScheme=
