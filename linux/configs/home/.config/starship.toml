@@ -1,78 +1,128 @@
 scan_timeout = 1000
 add_newline = true
+palette = "light"
 
-format = """[╭─](#0067c0) ${custom.dir}${custom.lock}$git_branch$git_status$python$nodejs$rust$golang$cmd_duration $status
-$character"""
-right_format = "$time"
+format = """$time$line_break\
+$character${custom.dir_root}${custom.dir_mid}${custom.dir_last}${custom.lock} \
+$git_branch$git_status$python$nodejs$rust$golang${custom.cpu}$memory_usage$battery$cmd_duration$status$line_break\
+[→](bold ink) """
 
-[os]
-disabled = false
-style = "bold #744da9"
-format = "[$symbol ]($style)"
-
-[os.symbols]
-Arch = "\uf303"
-Linux = "\uf17c"
-
-[directory]
-fish_style_pwd_dir_length = 1
-truncate_to_repo = false
-format = "[$path$read_only](bold #0067c0) "
-read_only = " \uf023 "
-home_symbol = "~"
-truncation_length = 3
-truncation_symbol = "…/"
-
-[git_branch]
-format = "[\ue0b6](fg:#e5e5e5)[\ue0a0 $branch](bg:#e5e5e5 fg:#1a1a1a)[\ue0b4](fg:#e5e5e5) "
-
-[git_status]
-format = "([$all_status$ahead_behind](bold #a85300) )"
-
-[python]
-symbol = "\ue73c "
-format = "[$symbol$version( \\($virtualenv\\))](#8a5d00) "
-
-[nodejs]
-symbol = "\ue718 "
-format = "[$symbol$version](#0f7b0f) "
-
-[rust]
-symbol = "\ue7a8 "
-format = "[$symbol$version](#a85300) "
-
-[golang]
-symbol = "\ue627 "
-format = "[$symbol$version](#00707a) "
-
-[cmd_duration]
-min_time = 2000
-format = "[\uf252 $duration](#6a6a6a) "
-
-[status]
-disabled = false
-format = "[✖ $status ](#c42b1c)"
-
-[character]
-success_symbol = "[╰─➤](#0067c0)"
-error_symbol = "[╰─➤](#c42b1c)"
+[palettes.light]
+ink = "#1a1a1a"
+teal = "#00707a"
+rose = "#c4314b"
+gold = "#8a5d00"
+green = "#3d7a0f"
+grey = "#6a6a6a"
 
 [time]
 disabled = false
-time_format = "%H:%M"
-format = "[\uf017 $time](#767676)"
+time_format = "%H:%M:%S"
+format = "🕒 [$time](rose)"
 
-[custom.dir]
+# ✔ / ✘ at the start of the second line
+[character]
+format = "$symbol "
+success_symbol = "[✔](bold ink)"
+error_symbol = "[✘](bold rose)"
+
+# Path in three colours: first part / middle / current folder
+[custom.dir_root]
 when = true
 shell = ["sh"]
 command = """
-p=$PWD
-case $p in "$HOME"|"$HOME"/*) p="~${p#"$HOME"}";; esac
-echo "$p" | awk -F/ 'NF>4 {$0=$1"/"$2"/"$3"/…/"$NF} 1'
+case $PWD in "$HOME"|"$HOME"/*) echo "~";; /) echo "/";; *) p=${PWD#/}; echo "/${p%%/*}";; esac
 """
-format = "[$output](bold #0067c0) "
+format = "[$output](teal)"
+
+[custom.dir_mid]
+when = true
+shell = ["sh"]
+command = """
+case $PWD in "$HOME") exit;; "$HOME"/*) p=${PWD#"$HOME"/};; *) p=${PWD#/}; case $p in */*) p=${p#*/};; *) exit;; esac;; esac
+case $p in */*) p=${p%/*};; *) exit;; esac
+case $p in */*/*) p="…/${p##*/}";; esac
+echo "$p"
+"""
+format = "([/](gold)[$output](rose))"
+
+[custom.dir_last]
+when = true
+shell = ["sh"]
+command = """
+case $PWD in "$HOME"|/) exit;; "$HOME"/*) echo "${PWD##*/}";; /*/*) echo "${PWD##*/}";; esac
+"""
+format = "([/](gold)[$output](teal))"
 
 [custom.lock]
 when = "test ! -w ."
 shell = ["sh"]
-format = "[\uf023 ](bold #0067c0) "
+format = " [\uf023](gold)"
+
+[git_branch]
+format = "[\ue0a0 $branch](rose) "
+
+[git_status]
+format = "([$all_status$ahead_behind](rose))"
+renamed = "»${count} "
+stashed = "≡ "
+conflicted = "=${count} "
+ahead = "⇡${count} "
+behind = "⇣${count} "
+diverged = "⇕⇡${ahead_count}⇣${behind_count} "
+modified = "✱${count} "
+staged = "+${count} "
+untracked = "?${count} "
+deleted = "✘${count} "
+
+[python]
+version_format = "${raw}"
+format = "🐍 [$version( \\($virtualenv\\))](rose) "
+
+[nodejs]
+format = "[\ue718 $version](green) "
+
+[rust]
+format = "[\ue7a8 $version](gold) "
+
+[golang]
+format = "[\ue627 $version](teal) "
+
+[memory_usage]
+disabled = false
+threshold = 0
+format = "RAM [$ram_pct](rose) "
+
+[battery]
+format = "$symbol[$percentage](rose) "
+full_symbol = "🔋 "
+charging_symbol = "⚡ "
+discharging_symbol = "🔋 "
+unknown_symbol = "🔋 "
+empty_symbol = "🪫 "
+
+[[battery.display]]
+threshold = 100
+style = "rose"
+
+[cmd_duration]
+min_time = 2000
+format = "[\uf252 $duration](grey) "
+
+[status]
+disabled = false
+format = "[$status](rose)"
+
+[custom.cpu]
+when = true
+shell = ["sh"]
+command = """
+read -r x a b c d e f g h y < /proc/stat
+t=$((a+b+c+d+e+f+g+h)); i=$((d+e))
+f=${XDG_RUNTIME_DIR:-/tmp}/starship-cpu
+pt=0; pi=0
+[ -r "$f" ] && read -r pt pi < "$f"
+echo "$t $i" > "$f"
+[ $t -gt $pt ] && echo "$((100*(t-pt-i+pi)/(t-pt)))%"
+"""
+format = "CPU [$output](rose) "

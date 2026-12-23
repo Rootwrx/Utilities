@@ -1,4 +1,6 @@
 grub-customizer
+intel-compute-runtime-legacy-bin
+intel-media-driver-legacy-bin
 markitdown-bin
 otf-kawkab-mono
 packettracer

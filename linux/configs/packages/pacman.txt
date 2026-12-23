@@ -23,6 +23,7 @@ dolphin
 dolphin-plugins
 dosfstools
 efibootmgr
+erdtree
 exfatprogs
 expac
 eza
@@ -44,9 +45,7 @@ hashcat
 hcxdumptool
 hcxtools
 htop
-intel-gmmlib
 intel-gpu-tools
-intel-media-driver
 intel-ucode
 inter-font
 iw
@@ -61,7 +60,6 @@ kio-admin
 klassy
 konsole
 kscreen
-kvantum
 kwallet-pam
 kwalletmanager
 less
