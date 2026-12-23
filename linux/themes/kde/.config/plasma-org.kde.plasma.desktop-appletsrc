@@ -40,14 +40,6 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
-[Containments][1][Applets][120]
-immutability=1
-plugin=org.kde.plasma.kicker
-transient=true
-
-[Containments][1][Applets][120][Configuration][General]
-favoritesPortedToKAstats=true
-
 [Containments][1][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
@@ -94,6 +86,7 @@ systemFavorites=suspend\\,hibernate\\,reboot\\,shutdown
 [Containments][74][Applets][118]
 immutability=1
 plugin=com.github.kenansalar.plasma-gnome-pager
+transient=true
 
 [Containments][74][Applets][118][Configuration][Appearance]
 dotSize=18
@@ -213,9 +206,8 @@ popupHeight=970
 popupWidth=504
 
 [Containments][74][Applets][94][Configuration][General]
-favIcon=https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png
-lastFavIcon=https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png
-url=https://chatgpt.com
+favIcon=https://duck.ai/apple-touch-icon.png
+lastFavIcon=https://duck.ai/apple-touch-icon.png
 
 [Containments][74][Applets][95]
 immutability=1
@@ -244,7 +236,7 @@ immutability=1
 plugin=org.kde.plasma.panelspacer
 
 [Containments][74][General]
-AppletOrder=100;75;95;97;77;96;118;78;94;79;90
+AppletOrder=100;75;95;97;77;96;78;94;79;90
 
 [ScreenMapping]
 itemsOnDisabledScreens=
