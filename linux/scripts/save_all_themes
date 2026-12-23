@@ -1,6 +1,7 @@
 #!/usr/bin/env fish
 # Usage: fish backup-kde-theme.fish           (back up)
 #        fish backup-kde-theme.fish restore   (apply)
+#        fish backup-kde-theme.fish logout    (light logout screen only, e.g. after a Plasma update)
 
 set root ~/Utilities/linux
 set dest $root/themes/kde
@@ -28,7 +29,32 @@ set items \
     .config/kscreenlockerrc \
     .config/ksplashrc \
     .config/breezerc \
+    .config/btop \
+    .config/micro \
     .config/konsolerc
+
+# light backdrop for the logout screen (system file, needs sudo)
+function light_logout
+    set f /usr/share/plasma/shells/org.kde.plasma.desktop/contents/logout/Logout.qml
+    if not test -f $f
+        echo "Logout screen: $f not found, skipped"
+        return 1
+    end
+    if not grep -q win11bg $f
+        sudo sed -i 's|^\( *\)color: "black".*|\1color: "#f3f3f3" // win11bg|' $f
+    end
+    if grep -q win11bg $f
+        echo "Logout screen: light"
+    else
+        echo "Logout screen: not changed (file differs or sudo failed)"
+        return 1
+    end
+end
+
+if test "$argv[1]" = logout
+    light_logout
+    exit
+end
 
 if test "$argv[1]" = restore
     if not test -d $dest
@@ -36,7 +62,11 @@ if test "$argv[1]" = restore
         exit 1
     end
     cp -a $dest/. ~/
-    and echo "Applied. Log out and back in."
+    or exit 1
+    test -f ~/.config/micro/colorschemes/win11.micro; and set -Ux MICRO_TRUECOLOR 1
+    light_logout
+    find ~/.cache -maxdepth 1 \( -name 'plasma_theme_*' -o -name 'ksvg-elements*' -o -name 'plasma-svgelements*' \) -delete 2>/dev/null
+    echo "Applied. Log out and back in."
     exit
 end
 
@@ -58,11 +88,12 @@ for item in $items
 end
 
 # Also include the extra themes already collected in Utilities
+# (never overwrites the files just saved from your live setup)
 for pair in color-schemes:.local/share/color-schemes themes/kvantum:.config/Kvantum
     set p (string split : $pair)
     if test -d $root/$p[1]
         mkdir -p $dest/$p[2]
-        cp -a $root/$p[1]/. $dest/$p[2]/
+        cp -a --update=none $root/$p[1]/. $dest/$p[2]/
     end
 end
 

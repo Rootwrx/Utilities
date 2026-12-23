@@ -83,24 +83,6 @@ compactMode=true
 favoritesPortedToKAstats=true
 systemFavorites=suspend\\,hibernate\\,reboot\\,shutdown
 
-[Containments][74][Applets][118]
-immutability=1
-plugin=com.github.kenansalar.plasma-gnome-pager
-transient=true
-
-[Containments][74][Applets][118][Configuration][Appearance]
-dotSize=18
-occupancyStyle=0
-
-[Containments][74][Applets][118][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][74][Applets][118][Configuration][General]
-dynamicWorkspaces=true
-enableScroll=false
-pillClickAction=2
-
 [Containments][74][Applets][75]
 immutability=1
 plugin=org.kde.plasma.panelspacer

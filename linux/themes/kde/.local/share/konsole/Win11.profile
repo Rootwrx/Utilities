@@ -16,9 +16,11 @@ TerminalMargin=8
 [Interaction Options]
 AutoCopySelectedText=true
 MiddleClickPasteMode=0
+OpenLinksByDirectClickEnabled=true
 TrimLeadingSpacesInSelectedText=true
 TrimTrailingSpacesInSelectedText=true
 TripleClickMode=0
+UnderlineFilesEnabled=true
 
 [Scrolling]
 HistoryMode=2

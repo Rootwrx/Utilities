@@ -1,9 +1,9 @@
 [General]
 Number of Actions=0
 
-[PlasmaTransientsConfig]
-popupHeight=550
-popupWidth=770
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
 
 [PlasmaViews][Panel 74]
 floating=0
