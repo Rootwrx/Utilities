@@ -40,6 +40,14 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
+[Containments][1][Applets][120]
+immutability=1
+plugin=org.kde.plasma.kicker
+transient=true
+
+[Containments][1][Applets][120][Configuration][General]
+favoritesPortedToKAstats=true
+
 [Containments][1][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
@@ -48,7 +56,7 @@ DialogWidth=810
 arrangement=1
 changedPositions={"desktop:/Chrome Passwords.csv":["1920x1080","0","0"]}
 lastResolution=1920x1080
-positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/kde-themes","0","1","desktop:/kde-themes.zip","0","2","desktop:/Chrome Passwords.csv","0","0"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
+positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/Chrome Passwords.csv","0","0"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
 sortMode=-1
 textLines=1
 
@@ -103,25 +111,6 @@ pillClickAction=2
 [Containments][74][Applets][75]
 immutability=1
 plugin=org.kde.plasma.panelspacer
-
-[Containments][74][Applets][76]
-immutability=1
-plugin=org.kde.plasma.kickoff
-
-[Containments][74][Applets][76][Configuration]
-popupHeight=753
-popupWidth=791
-
-[Containments][74][Applets][76][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][74][Applets][76][Configuration][General]
-alphaSort=true
-applicationsDisplay=0
-compactMode=true
-favoritesPortedToKAstats=true
-systemFavorites=suspend\\,hibernate\\,reboot\\,shutdown
 
 [Containments][74][Applets][77]
 immutability=1
@@ -220,8 +209,8 @@ immutability=1
 plugin=ChatAI-Plasmoid
 
 [Containments][74][Applets][94][Configuration]
-popupHeight=832
-popupWidth=716
+popupHeight=970
+popupWidth=504
 
 [Containments][74][Applets][94][Configuration][General]
 favIcon=https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png
@@ -255,8 +244,8 @@ immutability=1
 plugin=org.kde.plasma.panelspacer
 
 [Containments][74][General]
-AppletOrder=100;75;95;97;76;77;96;118;78;94;79;90
+AppletOrder=100;75;95;97;77;96;118;78;94;79;90
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes.zip,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
+screenMapping=desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12

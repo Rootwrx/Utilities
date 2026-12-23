@@ -1,6 +1,10 @@
 [General]
 Number of Actions=0
 
+[PlasmaTransientsConfig]
+popupHeight=550
+popupWidth=770
+
 [PlasmaViews][Panel 74]
 floating=0
 floatingApplets=1

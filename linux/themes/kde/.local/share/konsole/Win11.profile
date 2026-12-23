@@ -10,10 +10,19 @@ UseCustomCursorColor=false
 [General]
 Name=Win11
 Parent=FALLBACK/
+TerminalCenter=false
 TerminalMargin=8
 
+[Interaction Options]
+AutoCopySelectedText=true
+MiddleClickPasteMode=0
+TrimLeadingSpacesInSelectedText=true
+TrimTrailingSpacesInSelectedText=true
+TripleClickMode=0
+
 [Scrolling]
-ScrollBarPosition=2
+HistoryMode=2
+ScrollBarPosition=0
 
 [Terminal Features]
 BlinkingCursorEnabled=false

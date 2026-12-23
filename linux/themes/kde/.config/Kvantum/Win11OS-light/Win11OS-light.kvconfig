@@ -427,10 +427,10 @@ frame=false
 
 [Menu]
 inherits=PanelButtonCommand
-frame.top=10
-frame.bottom=10
-frame.left=10
-frame.right=10
+frame.top=16
+frame.bottom=16
+frame.left=16
+frame.right=16
 frame.element=menu
 interior.element=menu
 text.normal.color=##444444

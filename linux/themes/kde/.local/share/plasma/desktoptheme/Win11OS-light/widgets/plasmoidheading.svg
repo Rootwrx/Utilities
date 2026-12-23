@@ -88,7 +88,7 @@
        id="rect3154"
        class="ColorScheme-Text"
        d="m 51,49 v 1 H 19 v -1 z"
-       style="color:#232629;opacity:0.15;fill:#000000;fill-opacity:1"
+       style="color:#232629;opacity:0.08;fill:#000000;fill-opacity:1"
        inkscape:connector-curvature="0" />
   </g>
   <path
@@ -109,7 +109,7 @@
        id="path3178"
        class="ColorScheme-Text"
        d="m 57,49 h -6 v 1 h 6 c 0,-1 -2e-5,0 0,-1 z"
-       style="color:#232629;opacity:0.15;fill:#000000;fill-opacity:1;fill-rule:evenodd"
+       style="color:#232629;opacity:0.08;fill:#000000;fill-opacity:1;fill-rule:evenodd"
        inkscape:connector-curvature="0" />
   </g>
   <g
@@ -124,7 +124,7 @@
        id="path3184"
        class="ColorScheme-Text"
        d="m 19,50 v -1 h -4 l -2,-2e-5 v 1 L 15,50 h 1 z"
-       style="color:#232629;opacity:0.15;fill:#000000;fill-opacity:1;fill-rule:evenodd"
+       style="color:#232629;opacity:0.08;fill:#000000;fill-opacity:1;fill-rule:evenodd"
        inkscape:connector-curvature="0" />
   </g>
   <path
