@@ -146,7 +146,7 @@ smallestReadableFont=Inter,13,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
 toolBarFont=Inter,14,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
 
 [Icons]
-Theme=Win11
+Theme=Win11-Bold-Tray
 
 [KDE]
 AnimationDurationFactor=0.5

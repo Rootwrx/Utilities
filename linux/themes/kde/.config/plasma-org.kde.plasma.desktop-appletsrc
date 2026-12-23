@@ -48,7 +48,7 @@ DialogWidth=810
 arrangement=1
 changedPositions={"desktop:/Chrome Passwords.csv":["1920x1080","0","0"]}
 lastResolution=1920x1080
-positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/kde-themes","0","1","desktop:/kde-themes.zip","0","2","desktop:/Chrome Passwords.csv","0","0"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
+positions={"1536x864":["1","8","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3","desktop:/langues","0","2","desktop:/IT","0","1"],"1600x900":["1","9","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"],"1670x939":["1","9","desktop:/kde-themes","0","1","desktop:/Chrome Passwords.csv","0","0"],"1745x982":["1","10"],"1829x1029":["1","10"],"1920x1080":["1","10","desktop:/Chrome Passwords.csv","0","0","desktop:/kde-themes.zip","0","2","desktop:/kde-themes","0","1"],"960x540":["1","5","desktop:/Active-Directory-for-Dummies.pdf","0","4","desktop:/IT","0","1","desktop:/langues","0","2","desktop:/hex0r","0","0","desktop:/طلب العلم","0","3"]}
 sortMode=-1
 textLines=1
 
@@ -167,8 +167,13 @@ showPercentage=true
 immutability=1
 plugin=org.kde.plasma.brightness
 
+[Containments][74][Applets][79][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
 [Containments][74][Applets][79][General]
 extraItems=org.kde.plasma.notifications,org.kde.plasma.devicenotifier,org.kde.plasma.mediacontroller,org.kde.plasma.manage-inputmethod,org.kde.plasma.keyboardlayout,org.kde.plasma.clipboard,org.kde.plasma.networkmanagement,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.kscreen,org.kde.plasma.brightness,org.kde.plasma.volume,org.kde.plasma.dwellclicker
+iconSpacing=6
 knownItems=org.kde.plasma.notifications,org.kde.plasma.devicenotifier,org.kde.plasma.mediacontroller,org.kde.plasma.manage-inputmethod,org.kde.plasma.keyboardlayout,org.kde.plasma.clipboard,org.kde.plasma.networkmanagement,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.kscreen,org.kde.plasma.brightness,org.kde.plasma.volume,org.kde.plasma.dwellclicker
 
 [Containments][74][Applets][90]
@@ -188,6 +193,7 @@ popupHeight=970
 popupWidth=504
 
 [Containments][74][Applets][94][Configuration][General]
+downloadPath=file:///home/hex/Downloads
 favIcon=https://duck.ai/apple-touch-icon.png
 lastFavIcon=https://duck.ai/apple-touch-icon.png
 
@@ -222,4 +228,4 @@ AppletOrder=100;75;95;97;77;96;78;94;79;90
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes.zip,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
+screenMapping=desktop:/kde-themes.zip,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/Chrome Passwords.csv,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12,desktop:/kde-themes,0,d2211f9c-fa2c-4549-baa3-7ef053ce1d12
