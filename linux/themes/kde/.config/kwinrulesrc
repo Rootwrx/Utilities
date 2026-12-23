@@ -1,0 +1,10 @@
+[6165695e-4144-4cf4-942f-54544b23cb8f]
+Description=Settings for systemsettings
+ignoregeometryrule=2
+minsize=400,300
+minsizerule=2
+wmclass=systemsettings
+wmclassmatch=2
+
+[General]
+Order=6165695e-4144-4cf4-942f-54544b23cb8f

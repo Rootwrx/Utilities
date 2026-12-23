@@ -79,12 +79,12 @@ BackgroundAlternate=204,228,247
 BackgroundNormal=80,149,209
 DecorationFocus=80,149,209
 DecorationHover=0,120,212
-ForegroundActive=255,255,255
-ForegroundInactive=220,235,250
-ForegroundLink=255,255,255
+ForegroundActive=26,26,26
+ForegroundInactive=26,26,26
+ForegroundLink=26,26,26
 ForegroundNegative=196,43,28
 ForegroundNeutral=157,93,0
-ForegroundNormal=255,255,255
+ForegroundNormal=26,26,26
 ForegroundPositive=15,123,15
 ForegroundVisited=116,77,169
 
