@@ -1,0 +1,11 @@
+[user]
+	email = smailettanjaoui@gmail.com
+	name = hex04
+[core]
+	editor = micro
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential

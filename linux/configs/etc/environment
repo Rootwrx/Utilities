@@ -1,0 +1,8 @@
+#
+# This file is parsed by pam_env module
+#
+# Syntax: simple "KEY=VAL" pairs on separate lines
+#
+
+# KWIN_FORCE_SW_CURSOR=1
+RUSTICL_ENABLE=iris

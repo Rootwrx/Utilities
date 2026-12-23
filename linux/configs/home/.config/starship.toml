@@ -1,0 +1,78 @@
+scan_timeout = 1000
+add_newline = true
+
+format = """[╭─](#0067c0) ${custom.dir}${custom.lock}$git_branch$git_status$python$nodejs$rust$golang$cmd_duration $status
+$character"""
+right_format = "$time"
+
+[os]
+disabled = false
+style = "bold #744da9"
+format = "[$symbol ]($style)"
+
+[os.symbols]
+Arch = "\uf303"
+Linux = "\uf17c"
+
+[directory]
+fish_style_pwd_dir_length = 1
+truncate_to_repo = false
+format = "[$path$read_only](bold #0067c0) "
+read_only = " \uf023 "
+home_symbol = "~"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+format = "[\ue0b6](fg:#e5e5e5)[\ue0a0 $branch](bg:#e5e5e5 fg:#1a1a1a)[\ue0b4](fg:#e5e5e5) "
+
+[git_status]
+format = "([$all_status$ahead_behind](bold #a85300) )"
+
+[python]
+symbol = "\ue73c "
+format = "[$symbol$version( \\($virtualenv\\))](#8a5d00) "
+
+[nodejs]
+symbol = "\ue718 "
+format = "[$symbol$version](#0f7b0f) "
+
+[rust]
+symbol = "\ue7a8 "
+format = "[$symbol$version](#a85300) "
+
+[golang]
+symbol = "\ue627 "
+format = "[$symbol$version](#00707a) "
+
+[cmd_duration]
+min_time = 2000
+format = "[\uf252 $duration](#6a6a6a) "
+
+[status]
+disabled = false
+format = "[✖ $status ](#c42b1c)"
+
+[character]
+success_symbol = "[╰─➤](#0067c0)"
+error_symbol = "[╰─➤](#c42b1c)"
+
+[time]
+disabled = false
+time_format = "%H:%M"
+format = "[\uf017 $time](#767676)"
+
+[custom.dir]
+when = true
+shell = ["sh"]
+command = """
+p=$PWD
+case $p in "$HOME"|"$HOME"/*) p="~${p#"$HOME"}";; esac
+echo "$p" | awk -F/ 'NF>4 {$0=$1"/"$2"/"$3"/…/"$NF} 1'
+"""
+format = "[$output](bold #0067c0) "
+
+[custom.lock]
+when = "test ! -w ."
+shell = ["sh"]
+format = "[\uf023 ](bold #0067c0) "

@@ -1,0 +1,19 @@
+# Static information about the filesystems.
+# See fstab(5) for details.
+
+# <file system> <dir> <type> <options> <dump> <pass>
+
+
+# /dev/sda5 LABEL=arch
+
+UUID=5cacb640-f561-4842-b72b-3ff37ceb73ab  /  ext4  rw,noatime  0 1
+
+# /dev/sda1
+UUID=0140-6C5C      	/boot/efi 	vfat      	rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,utf8,errors=remount-ro	0 2
+
+# Windows partition with ntfs-3g
+# UUID=C452D87252D86AA6 /mnt/Windows ntfs-3g rw,uid=1000,gid=957,fmask=0117,dmask=0007,noatime,windows_names,nofail,x-systemd.device-timeout=5s 0 0
+
+# # Windows partition with ntfs3
+
+UUID=C452D87252D86AA6 /mnt/Windows ntfs3 rw,uid=1000,gid=1000,fmask=0117,dmask=0007,noatime,nofail,noauto,x-udisks-auth,x-systemd.device-timeout=5s 0 0

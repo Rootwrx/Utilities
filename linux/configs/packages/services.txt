@@ -1,0 +1,13 @@
+ananicy-cpp.service               enabled disabled
+getty@.service                    enabled enabled
+NetworkManager-dispatcher.service enabled disabled
+NetworkManager.service            enabled disabled
+sddm.service                      enabled disabled
+thermald.service                  enabled disabled
+vmtoolsd.service                  enabled disabled
+vmware-networks.service           enabled disabled
+vmware-usbarbitrator.service      enabled disabled
+vmware-vmblock-fuse.service       enabled disabled
+systemd-userdbd.socket            enabled enabled
+remote-fs.target                  enabled enabled
+fstrim.timer                      enabled disabled

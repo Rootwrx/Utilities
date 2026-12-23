@@ -1,0 +1,11 @@
+grub-customizer
+markitdown-bin
+otf-kawkab-mono
+packettracer
+taskmanager-qt
+ttf-clear-sans
+ttf-sil-kawkab-mono
+vmware-keymaps
+vmware-workstation
+whatsdesk-bin
+yay-bin
