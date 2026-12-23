@@ -1,6 +1,6 @@
 [Appearance]
 ColorScheme=Win11Light
-Font=JetBrains Mono,17,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+Font=JetBrains Mono,16,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
 
 [Cursor Options]
 CursorShape=0

@@ -168,14 +168,14 @@
       <svg:path id="path112" d="m 222.9062,667.5938 -0.5,0.0625 0.3125,2.9688 0.5,-0.0312 -0.3125,-3 z m 4.1875,0 -0.3125,3 0.5,0.0312 0.3125,-2.9688 -0.5,-0.0625 z m -8.8125,0.9375 -0.4688,0.1562 0.9375,2.8438 0.4688,-0.1562 -0.9375,-2.8438 z m 13.4375,0 -0.9375,2.8438 0.4688,0.1562 0.9375,-2.8438 -0.4688,-0.1562 z m -21.5938,4.5938 -0.375,0.3125 2.0312,2.25 0.3438,-0.3438 -2,-2.2188 z m 29.75,0 -2,2.2188 0.3438,0.3438 2.0312,-2.25 -0.375,-0.3125 z m -32.9375,3.4375 -0.2812,0.4062 2.4062,1.7812 0.3125,-0.4062 -2.4375,-1.7812 z m 36.125,0 -2.4375,1.7812 0.3125,0.4062 2.4062,-1.7812 -0.2812,-0.4062 z m -38.5,4.0625 -0.2188,0.4375 2.75,1.25 0.1875,-0.4688 -2.7188,-1.2188 z m 40.875,0 -2.7188,1.2188 0.1875,0.4688 2.75,-1.25 -0.2188,-0.4375 z m -42.4062,4.4375 -0.0937,0.5 2.9375,0.625 0.0937,-0.5 -2.9375,-0.625 z m 43.9375,0 -2.9375,0.625 0.0937,0.5 2.9375,-0.625 -0.0937,-0.5 z m -41.0938,8.75 -2.9375,0.625 0.0937,0.5 2.9375,-0.625 -0.0937,-0.5 z m 38.25,0 -0.0937,0.5 2.9375,0.625 0.0937,-0.5 -2.9375,-0.625 z m -37.0312,3.875 -2.75,1.25 0.2188,0.4375 2.7188,-1.2188 -0.1875,-0.4688 z m 35.8125,0 -0.1875,0.4688 2.7188,1.2188 0.2188,-0.4375 -2.75,-1.25 z m -33.8438,3.5625 -2.4062,1.7812 0.2812,0.4062 2.4375,-1.7812 -0.3125,-0.4062 z m 31.875,0 -0.3125,0.4062 2.4375,1.7812 0.2812,-0.4062 -2.4062,-1.7812 z m -29.1562,3.0625 -2.0312,2.25 0.375,0.3125 2,-2.2188 -0.3438,-0.3438 z m 26.4375,0 -0.3438,0.3438 2,2.2188 0.375,-0.3125 -2.0312,-2.25 z" />
     </svg:g>
   </svg:g>
-  <svg:circle id="dial-handle" cx="98" cy="855" r="5" style="fill:#0067c0;fill-opacity:1" />
+  <svg:circle id="dial-handle" cx="98" cy="855" r="5" style="fill:#5095d1;fill-opacity:1" />
   <svg:g id="button-default-indicator" transform="translate(-367.5,-2.50006)">
     <svg:rect style="opacity:0;fill:#7b7b7b" id="rect139" width="25" height="25" x="375" y="87.5" />
     <svg:path style="opacity:0.001" id="path141" d="m 396.25,86.25 -17.5,17.5 17.5,0 z" />
   </svg:g>
   <svg:g id="radio-checked-normal" transform="translate(-0.5,19.99994)">
     <svg:g id="g168">
-      <svg:path style="fill:#0067c0;fill-opacity:1" id="path166" d="m 105.5,220 c -4.40644,0 -7.999995,3.59356 -8,8 5e-6,4.40644 3.59356,8 8,8 4.40643,0 8,-3.59357 8,-8 0,-4.40643 -3.59357,-8 -8,-8 z m 0,2 c 3.32567,0 6,2.67433 6,6 0,3.32567 -2.67433,6 -6,6 -3.32568,0 -6,-2.67432 -6,-6 3e-6,-3.32568 2.67432,-6 6,-6 z m 0,3 a 3,3 0 0 0 -3,3 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 3,3 0 0 0 -3,-3 z" transform="translate(0,-19.99994)" />
+      <svg:path style="fill:#5095d1;fill-opacity:1" id="path166" d="m 105.5,220 c -4.40644,0 -7.999995,3.59356 -8,8 5e-6,4.40644 3.59356,8 8,8 4.40643,0 8,-3.59357 8,-8 0,-4.40643 -3.59357,-8 -8,-8 z m 0,2 c 3.32567,0 6,2.67433 6,6 0,3.32567 -2.67433,6 -6,6 -3.32568,0 -6,-2.67432 -6,-6 3e-6,-3.32568 2.67432,-6 6,-6 z m 0,3 a 3,3 0 0 0 -3,3 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 3,3 0 0 0 -3,-3 z" transform="translate(0,-19.99994)" />
     </svg:g>
   </svg:g>
   <svg:g id="splitter-grip-normal" transform="matrix(1.1428571,0,0,1,-38.285716,-208.00012)" style="opacity:0.001">
@@ -191,7 +191,7 @@
   </svg:g>
   <svg:g id="resize-grip-focused" transform="translate(42,-50.00006)" style="opacity:0.001">
     <svg:rect style="opacity:0;fill:#7b7b7b" id="rect193" width="25" height="25" x="375" y="87.5" />
-    <svg:path style="fill:#0067c0;fill-opacity:1" id="path195" d="m 398.5859,91.0859 c -7.80469,7.80469 -15.6094,15.6094 -23.4141,23.4141 8.9427,0 17.8854,0 26.8281,0 0,-8.94271 0,-17.8854 0,-26.8281 -1.13802,1.13802 -2.27604,2.27604 -3.41406,3.41406 z" />
+    <svg:path style="fill:#5095d1;fill-opacity:1" id="path195" d="m 398.5859,91.0859 c -7.80469,7.80469 -15.6094,15.6094 -23.4141,23.4141 8.9427,0 17.8854,0 26.8281,0 0,-8.94271 0,-17.8854 0,-26.8281 -1.13802,1.13802 -2.27604,2.27604 -3.41406,3.41406 z" />
   </svg:g>
   <svg:path id="expand-progress-pattern-normal" d="m 410,159.99994 0,10 10,0 0,-10 -10,0 z" />
   <svg:path id="expand-progress-normal" d="m 410,169.99994 0,10 10,0 0,-10 -10,0 z" />
@@ -208,14 +208,14 @@
     <svg:rect id="tab-normal-bottomright" width="10" height="10" x="35" y="900" />
     <svg:rect id="tab-normal-bottomleft" width="10" height="10" x="15" y="900" />
   </svg:g>
-  <svg:path id="old-lineedit-focused-bottom" d="m 377.5,130 h 32 v -2 h -32 z" style="fill:#0067c0;stroke-width:1;fill-opacity:1" inkscape:connector-curvature="0" />
+  <svg:path id="old-lineedit-focused-bottom" d="m 377.5,130 h 32 v -2 h -32 z" style="fill:#5095d1;stroke-width:1;fill-opacity:1" inkscape:connector-curvature="0" />
   <svg:g id="splitter-grip-focused" transform="matrix(1.1428571,0,0,1,-10.285716,-208.00012)" style="opacity:0.001">
     <svg:rect style="opacity:0" id="rect247" width="7" height="32" x="275" y="1039" />
     <svg:rect style="fill:#5a616e" id="rect249" width="1.75" height="32" x="277.63" y="1039" />
   </svg:g>
   <svg:use id="splitter-grip-pressed" width="100%" height="100%" x="0" y="0" transform="translate(30,0)" xlink:href="#splitter-grip-focused" style="opacity:0.001" />
   <svg:rect id="expand-combo-normal" width="10" height="10" x="10" y="20" />
-  <svg:path id="old-combo-pressed-bottom" d="m 416,131 h 32 v -2 h -32 z" style="fill:#0067c0;stroke-width:1;fill-opacity:1" inkscape:connector-curvature="0" />
+  <svg:path id="old-combo-pressed-bottom" d="m 416,131 h 32 v -2 h -32 z" style="fill:#5095d1;stroke-width:1;fill-opacity:1" inkscape:connector-curvature="0" />
   <svg:path id="old-combo-focused-bottom" d="m 416,127 h 32 v -2 h -32 z" style="fill:#a6abae;stroke-width:1" inkscape:connector-curvature="0" />
   <svg:g id="g338" transform="translate(0,19.99994)">
     <svg:rect id="old-lineedit-normal-topleft" width="2" height="2" x="345" y="95.5" style="opacity:0" />
@@ -233,23 +233,23 @@
     <svg:rect id="old-combo-normal-bottomright" width="2" height="2" x="436.5" y="90" style="opacity:0" />
     <svg:rect id="old-combo-normal-right" width="2" height="2" x="436.5" y="88" style="opacity:0" />
   </svg:g>
-  <svg:path id="menubaritem-pressed-left" d="m 201.76923,992.2305 0,-18.4614 -5.76923,0 3.5e-4,18.4615 z" style="opacity:1;fill:#0067c0;fill-opacity:1" />
-  <svg:path id="menubaritem-pressed-topleft" d="m 201.76917,967.9999 c -3.17301,-10e-5 -5.76916,2.5961 -5.76915,5.7691 l 5.76918,0 z" style="opacity:1;fill:#0067c0;fill-opacity:1" />
-  <svg:path id="menubaritem-pressed" d="m 201.76923,973.7691 0,18.4615 18.46154,0 0,-18.4615 -18.46154,0 z" style="opacity:1;fill:#0067c0;fill-opacity:1" />
-  <svg:path id="menubaritem-pressed-right" d="m 220.23077,992.2305 0,-18.4614 5.76923,0 -3.6e-4,18.4615 z" style="opacity:1;fill:#0067c0;fill-opacity:1" />
-  <svg:path id="menubaritem-pressed-topright" d="m 220.23083,967.9999 c 3.17301,-10e-5 5.76916,2.5961 5.76915,5.7691 l -5.76918,0 z" style="opacity:1;fill:#0067c0;fill-opacity:1" />
-  <svg:path id="menubaritem-pressed-top" d="m 201.76929,973.7691 18.46142,0 0,-5.7692 -18.46154,0 z" style="opacity:1;fill:#0067c0;fill-opacity:1" />
+  <svg:path id="menubaritem-pressed-left" d="m 201.76923,992.2305 0,-18.4614 -5.76923,0 3.5e-4,18.4615 z" style="opacity:1;fill:#5095d1;fill-opacity:1" />
+  <svg:path id="menubaritem-pressed-topleft" d="m 201.76917,967.9999 c -3.17301,-10e-5 -5.76916,2.5961 -5.76915,5.7691 l 5.76918,0 z" style="opacity:1;fill:#5095d1;fill-opacity:1" />
+  <svg:path id="menubaritem-pressed" d="m 201.76923,973.7691 0,18.4615 18.46154,0 0,-18.4615 -18.46154,0 z" style="opacity:1;fill:#5095d1;fill-opacity:1" />
+  <svg:path id="menubaritem-pressed-right" d="m 220.23077,992.2305 0,-18.4614 5.76923,0 -3.6e-4,18.4615 z" style="opacity:1;fill:#5095d1;fill-opacity:1" />
+  <svg:path id="menubaritem-pressed-topright" d="m 220.23083,967.9999 c 3.17301,-10e-5 5.76916,2.5961 5.76915,5.7691 l -5.76918,0 z" style="opacity:1;fill:#5095d1;fill-opacity:1" />
+  <svg:path id="menubaritem-pressed-top" d="m 201.76929,973.7691 18.46142,0 0,-5.7692 -18.46154,0 z" style="opacity:1;fill:#5095d1;fill-opacity:1" />
   <svg:g id="menubaritem-pressed-bottom" transform="translate(-171,573.99984)">
     <svg:path id="menubaritem-pressed-bottom2" d="m 391.23065,418.23077 -18.46142,0 0,5.76923 18.46154,0 z" style="opacity:0.001;fill:#ffffff" />
-    <svg:path style="fill:#0067c0;fill-opacity:1" id="path398" d="m 391.23065,418.231 -18.46142,0 0,5.769 18.46154,0 z" />
+    <svg:path style="fill:#5095d1;fill-opacity:1" id="path398" d="m 391.23065,418.231 -18.46142,0 0,5.769 18.46154,0 z" />
   </svg:g>
   <svg:g id="menubaritem-pressed-bottomleft" transform="translate(-171,573.99984)">
     <svg:path id="menubaritem-pressed-bottomleft2" d="m 372.76923,424 c -3.17305,0 -5.7692,-2.59615 -5.76918,-5.7692 l 5.76917,-5e-5 z" style="opacity:0.001;fill:#ffffff" />
-    <svg:rect style="fill:#0067c0;fill-opacity:1" id="rect402" width="5.769" height="5.769" x="367" y="418.23" />
+    <svg:rect style="fill:#5095d1;fill-opacity:1" id="rect402" width="5.769" height="5.769" x="367" y="418.23" />
   </svg:g>
   <svg:g id="menubaritem-pressed-bottomright" transform="matrix(-1,0,0,1,593.00023,573.99984)">
     <svg:path style="opacity:0.001;fill:#ffffff" id="path405" d="m 372.76923,424 c -3.17305,0 -5.7692,-2.59615 -5.76918,-5.7692 l 5.76917,-5e-5 z" />
-    <svg:rect style="fill:#0067c0;fill-opacity:1" id="rect407" width="5.769" height="5.769" x="367" y="418.23" />
+    <svg:rect style="fill:#5095d1;fill-opacity:1" id="rect407" width="5.769" height="5.769" x="367" y="418.23" />
   </svg:g>
   <svg:g id="mdi-close-normal" transform="translate(-37,-83.03012)">
     <svg:rect style="opacity:0.001" id="rect410" width="16" height="16" x="54" y="428.03" />
@@ -285,19 +285,19 @@
   </svg:g>
   <svg:g id="mdi-close-pressed" transform="translate(-37,-49.03012)">
     <svg:rect style="opacity:0.001" id="rect450" width="16" height="16" x="54" y="428.03" />
-    <svg:path style="fill:#0067c0;fill-opacity:1" id="path452" d="m 65.002415,432.02406 a 1,1 0 0 0 -0.70703,0.29297 l -2.29297,2.29297 -2.2832,-2.2832 a 1,1 0 0 0 -0.01,-0.01 1,1 0 0 0 -0.70117,-0.28906 l -0.01,0.0137 a 1,1 0 0 0 -1,1 1,1 0 0 0 0.29297,0.70703 l 2.29297,2.29297 -2.29297,2.29297 a 1,1 0 0 0 -0.28906,0.69922 1,1 0 0 0 1,1 1,1 0 0 0 0.70703,-0.29297 l 2.29297,-2.29297 2.2832,2.2832 a 1,1 0 0 0 0.7168,0.30274 1,1 0 0 0 1,-1 1,1 0 0 0 -0.29297,-0.70703 l -2.30078,-2.29883 2.2832,-2.2832 a 1,1 0 0 0 0.31055,-0.72071 1,1 0 0 0 -1,-1 z" />
+    <svg:path style="fill:#5095d1;fill-opacity:1" id="path452" d="m 65.002415,432.02406 a 1,1 0 0 0 -0.70703,0.29297 l -2.29297,2.29297 -2.2832,-2.2832 a 1,1 0 0 0 -0.01,-0.01 1,1 0 0 0 -0.70117,-0.28906 l -0.01,0.0137 a 1,1 0 0 0 -1,1 1,1 0 0 0 0.29297,0.70703 l 2.29297,2.29297 -2.29297,2.29297 a 1,1 0 0 0 -0.28906,0.69922 1,1 0 0 0 1,1 1,1 0 0 0 0.70703,-0.29297 l 2.29297,-2.29297 2.2832,2.2832 a 1,1 0 0 0 0.7168,0.30274 1,1 0 0 0 1,-1 1,1 0 0 0 -0.29297,-0.70703 l -2.30078,-2.29883 2.2832,-2.2832 a 1,1 0 0 0 0.31055,-0.72071 1,1 0 0 0 -1,-1 z" />
   </svg:g>
   <svg:g id="mdi-minimize-pressed" transform="translate(-37,-49.03012)">
     <svg:rect style="opacity:0.001" id="rect455" width="16" height="16" x="72" y="428.03" />
-    <svg:rect style="fill:#0067c0;fill-opacity:1" id="rect457" width="8" height="2" x="76" y="435.03" rx="1" ry="1" />
+    <svg:rect style="fill:#5095d1;fill-opacity:1" id="rect457" width="8" height="2" x="76" y="435.03" rx="1" ry="1" />
   </svg:g>
   <svg:g id="mdi-maximize-pressed" transform="translate(-37,-49.03012)">
     <svg:rect style="opacity:0.001" id="rect460" width="16" height="16" x="90" y="428.03" />
-    <svg:path style="fill:#0067c0;fill-opacity:1" id="path462" d="m 98,432.0293 c -0.554,0 -1,0.446 -1,1 l 0,2 -2,0 c -0.554,0 -1,0.446 -1,1 0,0.554 0.446,1 1,1 l 2,0 0,2 c 0,0.554 0.446,1 1,1 0.554,0 1,-0.446 1,-1 l 0,-2 2,0 c 0.554,0 1,-0.446 1,-1 0,-0.554 -0.446,-1 -1,-1 l -2,0 0,-2 c 0,-0.554 -0.446,-1 -1,-1 z" />
+    <svg:path style="fill:#5095d1;fill-opacity:1" id="path462" d="m 98,432.0293 c -0.554,0 -1,0.446 -1,1 l 0,2 -2,0 c -0.554,0 -1,0.446 -1,1 0,0.554 0.446,1 1,1 l 2,0 0,2 c 0,0.554 0.446,1 1,1 0.554,0 1,-0.446 1,-1 l 0,-2 2,0 c 0.554,0 1,-0.446 1,-1 0,-0.554 -0.446,-1 -1,-1 l -2,0 0,-2 c 0,-0.554 -0.446,-1 -1,-1 z" />
   </svg:g>
   <svg:g id="mdi-restore-pressed" transform="translate(-37,-49.03012)">
     <svg:rect style="opacity:0.001" id="rect465" width="16" height="16" x="108" y="428.03" />
-    <svg:path style="fill:#0067c0;fill-opacity:1" id="path467" d="m 116,432.0293 a 4,4 0 0 0 -4,4 4,4 0 0 0 4,4 4,4 0 0 0 4,-4 4,4 0 0 0 -4,-4 z m 0,2 a 2,2 0 0 1 2,2 2,2 0 0 1 -2,2 2,2 0 0 1 -2,-2 2,2 0 0 1 2,-2 z" />
+    <svg:path style="fill:#5095d1;fill-opacity:1" id="path467" d="m 116,432.0293 a 4,4 0 0 0 -4,4 4,4 0 0 0 4,4 4,4 0 0 0 4,-4 4,4 0 0 0 -4,-4 z m 0,2 a 2,2 0 0 1 2,2 2,2 0 0 1 -2,2 2,2 0 0 1 -2,-2 2,2 0 0 1 2,-2 z" />
   </svg:g>
   <svg:g id="mdi-close-disabled" transform="translate(-37,-32.03012)">
     <svg:rect style="opacity:0.001" id="rect470" width="16" height="16" x="54" y="428.03" />
@@ -328,9 +328,9 @@
   </svg:g>
   <svg:rect id="expand-tbutton-normal" width="8" height="8" x="190" y="20" />
   <svg:path id="toolbar-handle" d="m 245,107 a 5,5 0 0 1 -10,0 5,5 0 1 1 10,0 z" style="opacity:0.16;fill:#ffffff" />
-  <svg:path style="fill:#0067c0;fill-opacity:1" id="checkbox-tristate-normal" d="m 349,220 c -1.108,0 -2,0.892 -2,2 v 12 c 0,1.108 0.892,2 2,2 h 12 c 1.108,0 2,-0.892 2,-2 v -12 c 0,-1.108 -0.892,-2 -2,-2 z m 2.59961,7 h 6.80078 c 0.8864,0 1.59961,0.169 1.59961,1 0,0.831 -0.71321,1 -1.59961,1 h -6.80078 C 350.71321,229 350,228.831 350,228 c 0,-0.831 0.71321,-1 1.59961,-1 z" />
+  <svg:path style="fill:#5095d1;fill-opacity:1" id="checkbox-tristate-normal" d="m 349,220 c -1.108,0 -2,0.892 -2,2 v 12 c 0,1.108 0.892,2 2,2 h 12 c 1.108,0 2,-0.892 2,-2 v -12 c 0,-1.108 -0.892,-2 -2,-2 z m 2.59961,7 h 6.80078 c 0.8864,0 1.59961,0.169 1.59961,1 0,0.831 -0.71321,1 -1.59961,1 h -6.80078 C 350.71321,229 350,228.831 350,228 c 0,-0.831 0.71321,-1 1.59961,-1 z" />
   <svg:g id="checkbox-checked-normal" transform="translate(-0.5,20)">
-    <svg:path style="fill:#0067c0;fill-opacity:1" id="path1598" d="m 274,207 c -1.108,0 -2,0.892 -2,2 v 12 c 0,1.108 0.892,2 2,2 h 12 c 1.108,0 2,-0.892 2,-2 v -12 c 0,-1.108 -0.892,-2 -2,-2 z m 10.05078,3.99023 a 1.0001,1.0001 0 0 1 0.67578,1.69532 l -5.61914,5.95703 -3.7168,-2.84961 a 1.0001,1.0001 0 1 1 1.21876,-1.58594 l 2.2832,1.75 4.38086,-4.64258 a 1.0001,1.0001 0 0 1 0.77734,-0.32422 z" transform="translate(0.5,-7)" />
+    <svg:path style="fill:#5095d1;fill-opacity:1" id="path1598" d="m 274,207 c -1.108,0 -2,0.892 -2,2 v 12 c 0,1.108 0.892,2 2,2 h 12 c 1.108,0 2,-0.892 2,-2 v -12 c 0,-1.108 -0.892,-2 -2,-2 z m 10.05078,3.99023 a 1.0001,1.0001 0 0 1 0.67578,1.69532 l -5.61914,5.95703 -3.7168,-2.84961 a 1.0001,1.0001 0 1 1 1.21876,-1.58594 l 2.2832,1.75 4.38086,-4.64258 a 1.0001,1.0001 0 0 1 0.77734,-0.32422 z" transform="translate(0.5,-7)" />
   </svg:g>
   <svg:g id="checkbox-tristate-focused" transform="translate(39.5,22.5)">
     <svg:path style="fill:#323232;fill-opacity:1" id="path1601" d="m 389.5,207 c -1.108,0 -2,0.892 -2,2 v 12 c 0,1.108 0.892,2 2,2 h 12 c 1.108,0 2,-0.892 2,-2 v -12 c 0,-1.108 -0.892,-2 -2,-2 z m 2.59961,7 h 6.80078 c 0.8864,0 1.59961,0.169 1.59961,1 0,0.831 -0.71321,1 -1.59961,1 h -6.80078 c -0.8864,0 -1.59961,-0.169 -1.59961,-1 0,-0.831 0.71321,-1 1.59961,-1 z" transform="translate(-40,-9.5)" />
@@ -364,7 +364,7 @@
   <svg:path inkscape:connector-curvature="0" id="titlebar-normal" d="m 397.5,414.49988 v 32 h 32 v -32 z" style="fill:#f5f5f5;fill-opacity:1;opacity:0.8" />
   <svg:use id="titlebar-focused" width="100%" height="100%" x="0" y="0" transform="translate(4.0800001e-6,-45)" xlink:href="#titlebar-normal" />
   <svg:path inkscape:connector-curvature="0" id="header-pressed" d="m 146,104.87957 h -6 v 6 h 6 z" style="opacity:0.18999999;fill:#ffffff" />
-  <svg:path inkscape:connector-curvature="0" id="header-toggled" d="m 124,104.87957 h -6 v 6 h 6 z" style="fill:#0067c0;fill-opacity:1" />
+  <svg:path inkscape:connector-curvature="0" id="header-toggled" d="m 124,104.87957 h -6 v 6 h 6 z" style="fill:#5095d1;fill-opacity:1" />
   <svg:path inkscape:connector-curvature="0" id="header-focused" d="m 108,104.87957 h -6 v 6 h 6 z" style="opacity:0.07999998;fill:#ffffff" />
   <svg:g id="focus-left" transform="matrix(0.95207788,0,0,1,11.534782,-19.236371)" style="stroke-width:1.02485812">
     <svg:path inkscape:connector-curvature="0" style="opacity:0.18999999;fill:#ffffff;stroke-width:1.02485812" id="path1484" d="m 183,121 v 10 h 2 v -10 z" />
@@ -401,27 +401,27 @@
   <svg:g id="slider-normal-right" transform="translate(232.21477,337.34303)">
     <svg:rect style="opacity:0.25;fill:#000000" id="rect1388" width="8" height="8" x="34" y="162" />
   </svg:g>
-  <svg:rect id="slider-toggled-topright" width="8" height="8" x="246.21477" y="491.34305" style="fill:#0067c0;fill-opacity:1" />
-  <svg:rect id="slider-toggled-bottomright" width="8" height="8" x="246.21477" y="507.34305" style="fill:#0067c0;fill-opacity:1" />
-  <svg:rect id="slider-toggled-topleft" width="8" height="8" x="238.21477" y="491.34305" style="fill:#0067c0;fill-opacity:1" />
-  <svg:rect id="slider-toggled-bottomleft" width="8" height="8" x="238.21477" y="507.34305" style="fill:#0067c0;fill-opacity:1" />
+  <svg:rect id="slider-toggled-topright" width="8" height="8" x="246.21477" y="491.34305" style="fill:#5095d1;fill-opacity:1" />
+  <svg:rect id="slider-toggled-bottomright" width="8" height="8" x="246.21477" y="507.34305" style="fill:#5095d1;fill-opacity:1" />
+  <svg:rect id="slider-toggled-topleft" width="8" height="8" x="238.21477" y="491.34305" style="fill:#5095d1;fill-opacity:1" />
+  <svg:rect id="slider-toggled-bottomleft" width="8" height="8" x="238.21477" y="507.34305" style="fill:#5095d1;fill-opacity:1" />
   <svg:rect id="slider-normal-topright" width="8" height="8" x="266.21475" y="491.34305" style="opacity:0.25;fill:#000000" />
   <svg:rect id="slider-normal-bottomright" width="8" height="8" x="266.21475" y="507.34305" style="opacity:0.25;fill:#000000" />
   <svg:rect id="slider-normal-topleft" width="8" height="8" x="258.21475" y="491.34305" style="opacity:0.25;fill:#000000" />
   <svg:rect id="slider-normal-bottomleft" width="8" height="8" x="258.21475" y="507.34305" style="opacity:0.25;fill:#000000" />
   <svg:g id="slider-toggled-right" transform="translate(212.21477,337.34303)">
-    <svg:rect style="fill:#0067c0;fill-opacity:1" id="rect1399" width="8" height="8" x="34" y="162" />
+    <svg:rect style="fill:#5095d1;fill-opacity:1" id="rect1399" width="8" height="8" x="34" y="162" />
   </svg:g>
   <svg:g id="slider-toggled-left" transform="translate(204.21477,337.34303)">
-    <svg:rect style="fill:#0067c0;fill-opacity:1" id="rect1402" width="8" height="8" x="34" y="162" />
+    <svg:rect style="fill:#5095d1;fill-opacity:1" id="rect1402" width="8" height="8" x="34" y="162" />
   </svg:g>
   <svg:g id="slider-normal-left" transform="translate(224.21477,337.34303)">
     <svg:rect style="opacity:0.25;fill:#000000" id="rect1405" width="8" height="8" x="34" y="162" />
   </svg:g>
-  <svg:rect id="tab-tear" width="15" height="15" x="420.76263" y="767.21796" style="fill:#0067c0;fill-opacity:1" />
+  <svg:rect id="tab-tear" width="15" height="15" x="420.76263" y="767.21796" style="fill:#5095d1;fill-opacity:1" />
   <svg:g id="menuitem-tearoff-focused" transform="translate(94.262642,-52.742092)">
     <svg:rect style="opacity:0;fill:#141414" id="rect149" width="7" height="9" x="686.5" y="-229.5" transform="rotate(90)" />
-    <svg:path inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1" id="path151" d="m 227.2385,689 h -2.2462 v 2 h 2.2462 z m -4.4924,0 H 220.5 v 2 h 2.2461 z" />
+    <svg:path inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1" id="path151" d="m 227.2385,689 h -2.2462 v 2 h 2.2462 z m -4.4924,0 H 220.5 v 2 h 2.2461 z" />
   </svg:g>
   <svg:path inkscape:connector-curvature="0" id="tabframe-normal" d="m 278.26264,676.25791 v 32 h 32 v -32 z" style="fill:#f5f5f5;fill-opacity:1" />
   <svg:g id="tabframe-normal-left" transform="matrix(0.8,0,0,0.98461538,257.26284,628.25633)">
@@ -1251,15 +1251,15 @@
       </svg:g>
     </svg:g>
   </svg:g>
-  <svg:path inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" id="progress-pattern-disabled-topleft" d="m 135.75,173.25027 v -7.5 c -4,0 -7.5,3.5 -7.5,7.5 z" />
-  <svg:rect width="7.5" x="128.25" y="173.25017" height="16" style="opacity:0.5;fill:#0067c0;fill-opacity:1;stroke:none" id="progress-pattern-disabled-left" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-top" xlink:href="#progress-pattern-disabled-left" transform="rotate(90,143.74998,181.25035)" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-topright" xlink:href="#progress-pattern-disabled-topleft" transform="rotate(90,143.74998,181.25035)" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-bottomright" xlink:href="#progress-pattern-disabled-topleft" transform="rotate(180,143.74997,181.25026)" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-right" xlink:href="#progress-pattern-disabled-left" transform="translate(23.5,2e-5)" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-bottom" xlink:href="#progress-pattern-disabled-left" transform="rotate(-90,143.74999,181.25031)" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-bottomleft" xlink:href="#progress-pattern-disabled-topleft" transform="rotate(-90,143.74999,181.25031)" />
-  <svg:use style="fill:#0067c0;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled" xlink:href="#progress-pattern-disabled-left" transform="matrix(2.1333333,0,0,1,-137.84996,2e-5)" />
+  <svg:path inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" id="progress-pattern-disabled-topleft" d="m 135.75,173.25027 v -7.5 c -4,0 -7.5,3.5 -7.5,7.5 z" />
+  <svg:rect width="7.5" x="128.25" y="173.25017" height="16" style="opacity:0.5;fill:#5095d1;fill-opacity:1;stroke:none" id="progress-pattern-disabled-left" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-top" xlink:href="#progress-pattern-disabled-left" transform="rotate(90,143.74998,181.25035)" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-topright" xlink:href="#progress-pattern-disabled-topleft" transform="rotate(90,143.74998,181.25035)" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-bottomright" xlink:href="#progress-pattern-disabled-topleft" transform="rotate(180,143.74997,181.25026)" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-right" xlink:href="#progress-pattern-disabled-left" transform="translate(23.5,2e-5)" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-bottom" xlink:href="#progress-pattern-disabled-left" transform="rotate(-90,143.74999,181.25031)" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled-bottomleft" xlink:href="#progress-pattern-disabled-topleft" transform="rotate(-90,143.74999,181.25031)" />
+  <svg:use style="fill:#5095d1;fill-opacity:1" width="450" x="0" y="0" height="1230" id="progress-pattern-disabled" xlink:href="#progress-pattern-disabled-left" transform="matrix(2.1333333,0,0,1,-137.84996,2e-5)" />
   <svg:g style="fill:#6c6e70;fill-opacity:1;fill-rule:evenodd;stroke:none" id="progress-normal-left" transform="matrix(0.8,0,0,0.98461538,154.75,122.2485)">
     <svg:path style="opacity:0.35;fill:#000000;fill-opacity:1;fill-rule:evenodd" id="path7133-8" d="M 28.75,81.2514 V 48.7516 h -7.5 v 32.5 z" inkscape:connector-curvature="0" />
     <svg:path style="color:#000000;line-height:normal;font-family:Sans;text-indent:0;text-align:start;text-transform:none;opacity:0.08;fill:#000000;fill-opacity:1" id="path7135-2" d="m 21.25,48.7516 v 32.5 h 2.5 v -32.5 z" inkscape:connector-curvature="0" />
@@ -1293,24 +1293,24 @@
     <svg:path style="color:#000000;line-height:normal;font-family:Sans;text-indent:0;text-align:start;text-transform:none;opacity:0.08;fill:#000000;fill-opacity:1" id="path7153-5" d="m 21.25,48.7516 v 32.5 h 2.5 v -32.5 z" inkscape:connector-curvature="0" />
   </svg:g>
   <svg:path inkscape:connector-curvature="0" d="m 177.75,170.2501 v 32 h 32 v -32 z" id="progress-normal" style="opacity:0.35;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#combo-normal" />
-  <svg:path d="m 77.5,170.00027 v 32.4998 H 70 v -32.5 z" id="progress-pattern-normal-left" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 77.5,210.00007 c -4,0 -7.5,-3.5 -7.5,-7.5 h 7.5 z" id="progress-pattern-normal-bottomleft" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 70,170.00007 c 0,-4 3.5,-7.5 7.5,-7.5 v 7.5 z" id="progress-pattern-normal-topleft" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="M 77.5002,202.50017 H 110 v 7.5 H 77.5 Z" id="progress-pattern-normal-bottom" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 109.95561,170.00017 h -32.4998 v -7.5 h 32.5 z" id="progress-pattern-normal-top" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 77.5,202.50017 v -32.5 H 110 v 32.5 z" id="progress-pattern-normal" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 110,170.00037 v 32.4998 h 7.5 v -32.5 z" id="progress-pattern-normal-right" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 110,210.00017 c 4,0 7.5,-3.5 7.5,-7.5 H 110 Z" id="progress-pattern-normal-bottomright" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="m 117.5,170.00017 c 0,-4 -3.5,-7.5 -7.5,-7.5 v 7.5 z" id="progress-pattern-normal-topright" inkscape:connector-curvature="0" style="fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" />
-  <svg:path d="M 17.5,170.0002 V 202.5 H 10 V 170 Z" id="progress-pattern-normal-inactive-left" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-left-3" />
-  <svg:path d="m 17.5,210 c -4,0 -7.5,-3.5 -7.5,-7.5 h 7.5 z" id="progress-pattern-normal-inactive-bottomleft" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-bottomleft-3" />
-  <svg:path d="m 10,170 c 0,-4 3.5,-7.5 7.5,-7.5 v 7.5 z" id="progress-pattern-normal-inactive-topleft" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-topleft-4" />
-  <svg:path d="M 17.5002,202.5001 H 50 v 7.5 H 17.5 Z" id="progress-pattern-normal-inactive-bottom" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-bottom-6" />
-  <svg:path d="m 49.95561,170.0001 h -32.4998 v -7.5 h 32.5 z" id="progress-pattern-normal-inactive-top" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-top-6" />
-  <svg:path d="m 17.5,202.5001 v -32.5 H 50 v 32.5 z" id="progress-pattern-normal-inactive" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-6" />
-  <svg:path d="m 50,170.0003 v 32.4998 h 7.5 v -32.5 z" id="progress-pattern-normal-inactive-right" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-right-1" />
-  <svg:path d="m 50,210.0001 c 4,0 7.5,-3.5 7.5,-7.5 H 50 Z" id="progress-pattern-normal-inactive-bottomright" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-bottomright-7" />
-  <svg:path d="m 57.5,170.0001 c 0,-4 -3.5,-7.5 -7.5,-7.5 v 7.5 z" id="progress-pattern-normal-inactive-topright" inkscape:connector-curvature="0" style="opacity:0.5;fill:#0067c0;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-topright-6" />
+  <svg:path d="m 77.5,170.00027 v 32.4998 H 70 v -32.5 z" id="progress-pattern-normal-left" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 77.5,210.00007 c -4,0 -7.5,-3.5 -7.5,-7.5 h 7.5 z" id="progress-pattern-normal-bottomleft" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 70,170.00007 c 0,-4 3.5,-7.5 7.5,-7.5 v 7.5 z" id="progress-pattern-normal-topleft" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="M 77.5002,202.50017 H 110 v 7.5 H 77.5 Z" id="progress-pattern-normal-bottom" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 109.95561,170.00017 h -32.4998 v -7.5 h 32.5 z" id="progress-pattern-normal-top" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 77.5,202.50017 v -32.5 H 110 v 32.5 z" id="progress-pattern-normal" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 110,170.00037 v 32.4998 h 7.5 v -32.5 z" id="progress-pattern-normal-right" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 110,210.00017 c 4,0 7.5,-3.5 7.5,-7.5 H 110 Z" id="progress-pattern-normal-bottomright" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="m 117.5,170.00017 c 0,-4 -3.5,-7.5 -7.5,-7.5 v 7.5 z" id="progress-pattern-normal-topright" inkscape:connector-curvature="0" style="fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <svg:path d="M 17.5,170.0002 V 202.5 H 10 V 170 Z" id="progress-pattern-normal-inactive-left" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-left-3" />
+  <svg:path d="m 17.5,210 c -4,0 -7.5,-3.5 -7.5,-7.5 h 7.5 z" id="progress-pattern-normal-inactive-bottomleft" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-bottomleft-3" />
+  <svg:path d="m 10,170 c 0,-4 3.5,-7.5 7.5,-7.5 v 7.5 z" id="progress-pattern-normal-inactive-topleft" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-topleft-4" />
+  <svg:path d="M 17.5002,202.5001 H 50 v 7.5 H 17.5 Z" id="progress-pattern-normal-inactive-bottom" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-bottom-6" />
+  <svg:path d="m 49.95561,170.0001 h -32.4998 v -7.5 h 32.5 z" id="progress-pattern-normal-inactive-top" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-top-6" />
+  <svg:path d="m 17.5,202.5001 v -32.5 H 50 v 32.5 z" id="progress-pattern-normal-inactive" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-6" />
+  <svg:path d="m 50,170.0003 v 32.4998 h 7.5 v -32.5 z" id="progress-pattern-normal-inactive-right" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-right-1" />
+  <svg:path d="m 50,210.0001 c 4,0 7.5,-3.5 7.5,-7.5 H 50 Z" id="progress-pattern-normal-inactive-bottomright" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-bottomright-7" />
+  <svg:path d="m 57.5,170.0001 c 0,-4 -3.5,-7.5 -7.5,-7.5 v 7.5 z" id="progress-pattern-normal-inactive-topright" inkscape:connector-curvature="0" style="opacity:0.5;fill:#5095d1;fill-opacity:1;fill-rule:evenodd;stroke:none" inkscape:label="#progress-pattern-normal-topright-6" />
   <svg:rect style="opacity:0.05;fill:#000000;fill-opacity:1" y="975" x="53" height="4" width="8" id="itemview-pressed-top" />
   <svg:rect style="opacity:0.05;fill:#000000;fill-opacity:1" y="987" x="53" height="4" width="8" id="itemview-pressed-bottom" />
   <svg:path style="opacity:0.05;fill:#000000;fill-opacity:1" d="m 53,979 h 8 v 8 h -8 z" id="itemview-pressed" />
@@ -1650,33 +1650,33 @@
 <svg:g id="combo-normal-bottomleft" transform="translate(120,-200)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#ffffff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#dcdcdc" stroke-width="1" /></svg:g>
 <svg:g id="combo-normal-bottom" transform="translate(140,-200)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="5" width="10" height="1" fill="#dcdcdc" /></svg:g>
 <svg:g id="combo-normal-bottomright" transform="translate(160,-200)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#ffffff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#dcdcdc" stroke-width="1" /></svg:g>
-<svg:g id="combo-focused-topleft" transform="translate(0,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#ffffff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-focused-top" transform="translate(20,-220)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="0" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="combo-focused-topright" transform="translate(40,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#ffffff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-focused-left" transform="translate(60,-220)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="0" width="1" height="10" fill="#0067c0" /></svg:g>
+<svg:g id="combo-focused-topleft" transform="translate(0,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#ffffff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-focused-top" transform="translate(20,-220)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="0" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="combo-focused-topright" transform="translate(40,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#ffffff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-focused-left" transform="translate(60,-220)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="0" width="1" height="10" fill="#5095d1" /></svg:g>
 <svg:g id="combo-focused" transform="translate(80,-220)"><svg:rect width="10" height="10" fill="#ffffff" /></svg:g>
-<svg:g id="combo-focused-right" transform="translate(100,-220)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="5" width="1" height="10" fill="#0067c0" /></svg:g>
-<svg:g id="combo-focused-bottomleft" transform="translate(120,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#ffffff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-focused-bottom" transform="translate(140,-220)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="5" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="combo-focused-bottomright" transform="translate(160,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#ffffff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-pressed-topleft" transform="translate(0,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-pressed-top" transform="translate(20,-240)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="combo-pressed-topright" transform="translate(40,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-pressed-left" transform="translate(60,-240)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#0067c0" /></svg:g>
+<svg:g id="combo-focused-right" transform="translate(100,-220)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="5" width="1" height="10" fill="#5095d1" /></svg:g>
+<svg:g id="combo-focused-bottomleft" transform="translate(120,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#ffffff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-focused-bottom" transform="translate(140,-220)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="5" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="combo-focused-bottomright" transform="translate(160,-220)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#ffffff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-pressed-topleft" transform="translate(0,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-pressed-top" transform="translate(20,-240)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="combo-pressed-topright" transform="translate(40,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-pressed-left" transform="translate(60,-240)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#5095d1" /></svg:g>
 <svg:g id="combo-pressed" transform="translate(80,-240)"><svg:rect width="10" height="10" fill="#f0f6ff" /></svg:g>
-<svg:g id="combo-pressed-right" transform="translate(100,-240)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#0067c0" /></svg:g>
-<svg:g id="combo-pressed-bottomleft" transform="translate(120,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-pressed-bottom" transform="translate(140,-240)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="combo-pressed-bottomright" transform="translate(160,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-toggled-topleft" transform="translate(0,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-toggled-top" transform="translate(20,-260)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="combo-toggled-topright" transform="translate(40,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-toggled-left" transform="translate(60,-260)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#0067c0" /></svg:g>
+<svg:g id="combo-pressed-right" transform="translate(100,-240)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#5095d1" /></svg:g>
+<svg:g id="combo-pressed-bottomleft" transform="translate(120,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-pressed-bottom" transform="translate(140,-240)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="combo-pressed-bottomright" transform="translate(160,-240)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-toggled-topleft" transform="translate(0,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-toggled-top" transform="translate(20,-260)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="combo-toggled-topright" transform="translate(40,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-toggled-left" transform="translate(60,-260)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#5095d1" /></svg:g>
 <svg:g id="combo-toggled" transform="translate(80,-260)"><svg:rect width="10" height="10" fill="#f0f6ff" /></svg:g>
-<svg:g id="combo-toggled-right" transform="translate(100,-260)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#0067c0" /></svg:g>
-<svg:g id="combo-toggled-bottomleft" transform="translate(120,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="combo-toggled-bottom" transform="translate(140,-260)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="combo-toggled-bottomright" transform="translate(160,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
+<svg:g id="combo-toggled-right" transform="translate(100,-260)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#5095d1" /></svg:g>
+<svg:g id="combo-toggled-bottomleft" transform="translate(120,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="combo-toggled-bottom" transform="translate(140,-260)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="combo-toggled-bottomright" transform="translate(160,-260)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
 <svg:g id="lineedit-normal-topleft" transform="translate(0,-280)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#ffffff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#dcdcdc" stroke-width="1" /></svg:g>
 <svg:g id="lineedit-normal-top" transform="translate(20,-280)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="0" width="10" height="1" fill="#dcdcdc" /></svg:g>
 <svg:g id="lineedit-normal-topright" transform="translate(40,-280)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#ffffff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#dcdcdc" stroke-width="1" /></svg:g>
@@ -1686,31 +1686,31 @@
 <svg:g id="lineedit-normal-bottomleft" transform="translate(120,-280)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#ffffff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#dcdcdc" stroke-width="1" /></svg:g>
 <svg:g id="lineedit-normal-bottom" transform="translate(140,-280)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="5" width="10" height="1" fill="#dcdcdc" /></svg:g>
 <svg:g id="lineedit-normal-bottomright" transform="translate(160,-280)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#ffffff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#dcdcdc" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-focused-topleft" transform="translate(0,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#ffffff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-focused-top" transform="translate(20,-300)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="0" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-focused-topright" transform="translate(40,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#ffffff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-focused-left" transform="translate(60,-300)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="0" width="1" height="10" fill="#0067c0" /></svg:g>
+<svg:g id="lineedit-focused-topleft" transform="translate(0,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#ffffff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-focused-top" transform="translate(20,-300)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="0" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-focused-topright" transform="translate(40,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#ffffff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-focused-left" transform="translate(60,-300)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="0" width="1" height="10" fill="#5095d1" /></svg:g>
 <svg:g id="lineedit-focused" transform="translate(80,-300)"><svg:rect width="10" height="10" fill="#ffffff" /></svg:g>
-<svg:g id="lineedit-focused-right" transform="translate(100,-300)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="5" width="1" height="10" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-focused-bottomleft" transform="translate(120,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#ffffff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-focused-bottom" transform="translate(140,-300)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="5" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-focused-bottomright" transform="translate(160,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#ffffff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-pressed-topleft" transform="translate(0,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-pressed-top" transform="translate(20,-320)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-pressed-topright" transform="translate(40,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-pressed-left" transform="translate(60,-320)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#0067c0" /></svg:g>
+<svg:g id="lineedit-focused-right" transform="translate(100,-300)"><svg:rect width="6" height="10" fill="#ffffff" /><svg:rect x="5" width="1" height="10" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-focused-bottomleft" transform="translate(120,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#ffffff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-focused-bottom" transform="translate(140,-300)"><svg:rect width="10" height="6" fill="#ffffff" /><svg:rect y="5" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-focused-bottomright" transform="translate(160,-300)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#ffffff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-pressed-topleft" transform="translate(0,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-pressed-top" transform="translate(20,-320)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-pressed-topright" transform="translate(40,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-pressed-left" transform="translate(60,-320)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#5095d1" /></svg:g>
 <svg:g id="lineedit-pressed" transform="translate(80,-320)"><svg:rect width="10" height="10" fill="#f0f6ff" /></svg:g>
-<svg:g id="lineedit-pressed-right" transform="translate(100,-320)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-pressed-bottomleft" transform="translate(120,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-pressed-bottom" transform="translate(140,-320)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-pressed-bottomright" transform="translate(160,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-toggled-topleft" transform="translate(0,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-toggled-top" transform="translate(20,-340)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-toggled-topright" transform="translate(40,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-toggled-left" transform="translate(60,-340)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#0067c0" /></svg:g>
+<svg:g id="lineedit-pressed-right" transform="translate(100,-320)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-pressed-bottomleft" transform="translate(120,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-pressed-bottom" transform="translate(140,-320)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-pressed-bottomright" transform="translate(160,-320)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-toggled-topleft" transform="translate(0,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 6A6 6 0 0 1 6 0V6Z" fill="#f0f6ff" /><svg:path d="M.5 6A5.5 5.5 0 0 1 6 .5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-toggled-top" transform="translate(20,-340)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="0" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-toggled-topright" transform="translate(40,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M0 0A6 6 0 0 1 6 6H0Z" fill="#f0f6ff" /><svg:path d="M0 .5A5.5 5.5 0 0 1 5.5 6" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-toggled-left" transform="translate(60,-340)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="0" width="1" height="10" fill="#5095d1" /></svg:g>
 <svg:g id="lineedit-toggled" transform="translate(80,-340)"><svg:rect width="10" height="10" fill="#f0f6ff" /></svg:g>
-<svg:g id="lineedit-toggled-right" transform="translate(100,-340)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-toggled-bottomleft" transform="translate(120,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
-<svg:g id="lineedit-toggled-bottom" transform="translate(140,-340)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#0067c0" /></svg:g>
-<svg:g id="lineedit-toggled-bottomright" transform="translate(160,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#0067c0" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-toggled-right" transform="translate(100,-340)"><svg:rect width="6" height="10" fill="#f0f6ff" /><svg:rect x="5" width="1" height="10" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-toggled-bottomleft" transform="translate(120,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 6A6 6 0 0 1 0 0H6Z" fill="#f0f6ff" /><svg:path d="M6 5.5A5.5 5.5 0 0 1 .5 0" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
+<svg:g id="lineedit-toggled-bottom" transform="translate(140,-340)"><svg:rect width="10" height="6" fill="#f0f6ff" /><svg:rect y="5" width="10" height="1" fill="#5095d1" /></svg:g>
+<svg:g id="lineedit-toggled-bottomright" transform="translate(160,-340)"><svg:rect width="6" height="6" fill="none" /><svg:path d="M6 0A6 6 0 0 1 0 6V0Z" fill="#f0f6ff" /><svg:path d="M5.5 0A5.5 5.5 0 0 1 0 5.5" fill="none" stroke="#5095d1" stroke-width="1" /></svg:g>
 </svg:svg>

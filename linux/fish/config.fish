@@ -26,10 +26,10 @@ set -U __done_notification_urgency_level low
 ## Environment setup
 # SDDM starts its greeter on X11; DISPLAY can leak into the Wayland session.
 # startplasma-wayland aborts immediately when DISPLAY is set, so drop it here too.
-if test "$XDG_SESSION_TYPE" = wayland
+# if test "$XDG_SESSION_TYPE" = wayland
    # set -e DISPLAY
    # set -e XAUTHORITY
-end
+# end
 
 # Apply .profile: use this to put fish compatible .profile stuff in
 if test -f ~/.fish_profile
@@ -370,7 +370,7 @@ function sudo
     end
 end
 
-
+# source ~/.venvs/global/bin/activate.fish
 # for -preset
 # ultrafast  ← lowest CPU, largest file
 # superfast
