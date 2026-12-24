@@ -1,0 +1,11 @@
+/home/hex/Downloads/scroll_desktops/target/release/build/futures-lite/0cb325cf55153c3f/out/futures_lite-0cb325cf55153c3f.d: /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs
+
+/home/hex/Downloads/scroll_desktops/target/release/build/futures-lite/0cb325cf55153c3f/out/libfutures_lite-0cb325cf55153c3f.rlib: /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs
+
+/home/hex/Downloads/scroll_desktops/target/release/build/futures-lite/0cb325cf55153c3f/out/libfutures_lite-0cb325cf55153c3f.rmeta: /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs
+
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs:

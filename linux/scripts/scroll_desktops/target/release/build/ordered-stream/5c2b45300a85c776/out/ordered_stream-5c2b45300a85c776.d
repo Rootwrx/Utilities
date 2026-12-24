@@ -1,0 +1,11 @@
+/home/hex/Downloads/scroll_desktops/target/release/build/ordered-stream/5c2b45300a85c776/out/ordered_stream-5c2b45300a85c776.d: /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md
+
+/home/hex/Downloads/scroll_desktops/target/release/build/ordered-stream/5c2b45300a85c776/out/libordered_stream-5c2b45300a85c776.rlib: /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md
+
+/home/hex/Downloads/scroll_desktops/target/release/build/ordered-stream/5c2b45300a85c776/out/libordered_stream-5c2b45300a85c776.rmeta: /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs /home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md
+
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs:
+/home/hex/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md:

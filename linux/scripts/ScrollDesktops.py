@@ -63,7 +63,6 @@ Item {
     property bool last: false
     property var docks: []        // plain rects {x,y,width,height}
     property var bigWins: []      // cached window info, no QObject reads while moving
-    property var popups: []       // launcher, tray popups, menus, KRunner...
     property var screenGeoms: []  // plain rects
     property real lastX: -1
     property real lastY: -1
@@ -88,28 +87,6 @@ Item {
                 ? Workspace.windowList() : Workspace.windows;
     }
 
-    // Open widgets must receive the wheel themselves. Tooltips and OSDs are
-    // left out so scrolling still works while they are showing over the panel.
-    function isPopup(w) {
-        if (w.tooltip || w.onScreenDisplay) return false;
-        if (w.appletPopup || w.popupWindow || w.popupMenu || w.dropdownMenu
-                || w.comboBox || w.notification || w.criticalNotification)
-            return true;
-        var cls = String(w.resourceClass);
-        if (cls.indexOf("krunner") !== -1) return true;
-        // any other plasmashell window (e.g. Application Dashboard)
-        return cls.indexOf("plasmashell") !== -1 && !w.dock;
-    }
-
-    function overPopup(p) {
-        for (var i = 0; i < popups.length; i++) {
-            var r = popups[i];
-            if (p.x >= r.x && p.x < r.x + r.width && p.y >= r.y && p.y < r.y + r.height)
-                return true;
-        }
-        return false;
-    }
-
     // Rebuild plain-JS caches. Runs on startup, on window/screen changes and every 3 s.
     function refresh() {
         try {
@@ -122,15 +99,14 @@ Item {
         } catch (err) { console.log("scrolldesktops screen refresh failed: " + err); }
 
         try {
-            var W = windowList(), d = [], bw = [], pu = [];
+            var W = windowList(), d = [], bw = [];
             for (var j = 0; j < W.length; j++) {
                 var w = W[j];
                 if (!w) continue;
                 var f = w.frameGeometry;
                 var r = {x:f.x, y:f.y, width:f.width, height:f.height};
-                if (w.desktopWindow || w.minimized || w.deleted) continue;
-                if (isPopup(w)) { pu.push(r); continue; }
                 if (w.dock) { d.push(r); continue; }
+                if (w.desktopWindow || w.minimized) continue;
                 bw.push({r:r,
                          full:w.fullScreen,
                          all:w.onAllDesktops || !w.desktops || w.desktops.length === 0,
@@ -138,16 +114,13 @@ Item {
             }
             docks = d;
             bigWins = bw;
-            popups = pu;
-            lastX = -1;           // a popup may open/close under a still cursor
-            evaluate();
         } catch (err) { console.log("scrolldesktops window refresh failed: " + err); }
     }
 
     Connections {
         target: Workspace
-        function onWindowAdded(w) { refresh(); refreshDebounce.restart(); }
-        function onWindowRemoved(w) { refresh(); refreshDebounce.restart(); }
+        function onWindowAdded(w) { refreshDebounce.start(); }
+        function onWindowRemoved(w) { refreshDebounce.start(); }
     }
 
     Timer { id: refreshDebounce; interval: 300; repeat: false; onTriggered: refresh() }
@@ -224,7 +197,6 @@ Item {
             // full window scan only while over a panel, and only against cached data
             if (onPanel && !coveredByBigWindow(p, sg)) inside = true;
         }
-        if (inside && overPopup(p)) inside = false;
         if (inside !== last) {
             last = inside;
             cornerCall.arguments = [inside];
